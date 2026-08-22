@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: dropday-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: dropday
+      POSTGRES_PASSWORD: dropday
+      POSTGRES_DB: dropday
+    volumes:
+      - dropday_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dropday -d dropday"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  dropday_pgdata:

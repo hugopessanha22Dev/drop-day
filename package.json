@@ -1,0 +1,17 @@
+{
+  "name": "dropday",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix front-end run dev",
+    "build": "npm --prefix front-end run build",
+    "start": "npm --prefix front-end run start",
+    "lint": "npm --prefix front-end run lint",
+    "test:front-end": "npm --prefix front-end run test",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:migrate": "npm --prefix front-end run db:migrate",
+    "db:studio": "npm --prefix front-end run db:studio",
+    "graphify:update": "graphify update ."
+  }
+}

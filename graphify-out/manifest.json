@@ -1,0 +1,612 @@
+{
+  "package.json": {
+    "mtime": 1787418677.0497077,
+    "ast_hash": "50036dee674711b7bd3c1cc461cffb7b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/SKILL.md": {
+    "mtime": 1785020879.6364906,
+    "ast_hash": "3687e2eedc4b57f1cb92ba739b8cca19",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/add-watch.md": {
+    "mtime": 1783427229.3725636,
+    "ast_hash": "d59d027fe449f06aa03905a01184e779",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/exports.md": {
+    "mtime": 1783427229.3730674,
+    "ast_hash": "9da2a2152e60a22f07f05fed5158f287",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/extraction-spec.md": {
+    "mtime": 1783427229.3730674,
+    "ast_hash": "42fef56a01698118f7fd722acdadea34",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/github-and-merge.md": {
+    "mtime": 1783427229.3742049,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/hooks.md": {
+    "mtime": 1783427229.3742049,
+    "ast_hash": "aea24fe86e18fe8aeb304403032cfce7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/query.md": {
+    "mtime": 1783427229.374931,
+    "ast_hash": "3c46f8ad006874260614ed8657d02307",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/transcribe.md": {
+    "mtime": 1783427229.3754528,
+    "ast_hash": "67b6a5fa6c0974e18f60db9f8932fbd8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify/references/update.md": {
+    "mtime": 1783427229.3754528,
+    "ast_hash": "c698309979460d0f02ba616417844399",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1785021033.1357112,
+    "ast_hash": "05e384eb211e0863741279c0f8141d5a",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1785011818.1117904,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1785021033.1592565,
+    "ast_hash": "56e5ed430583b66521dc57e4b9440610",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "eb5eddec76053946be9a7bc75b4ece3f",
+    "semantic_hash": ""
+  },
+  ".vscode/settings.json": {
+    "mtime": 1787411703.8904672,
+    "ast_hash": "932b80ee4163d231b8ed3adbae5a8170",
+    "semantic_hash": ""
+  },
+  ".cursor/skills/dropday-affiliates/SKILL.md": {
+    "mtime": 1785021033.1292007,
+    "ast_hash": "08355a82b0e78872d3767d2b2aaa7a54",
+    "semantic_hash": ""
+  },
+  ".cursor/skills/dropday-architecture/SKILL.md": {
+    "mtime": 1785021033.1497414,
+    "ast_hash": "6dab122e1ee8c2f3368c25461436acd3",
+    "semantic_hash": ""
+  },
+  ".cursor/skills/dropday-feature/SKILL.md": {
+    "mtime": 1785021033.1372166,
+    "ast_hash": "04dcd4ef75be97610dbff8bea2857141",
+    "semantic_hash": ""
+  },
+  ".cursor/skills/dropday-sync/SKILL.md": {
+    "mtime": 1785021033.139228,
+    "ast_hash": "8ef652a5424640ba9b89f24638db34b8",
+    "semantic_hash": ""
+  },
+  "docs/README.md": {
+    "mtime": 1785021033.1327095,
+    "ast_hash": "106004fe0f764c0c19e80acd31fc3599",
+    "semantic_hash": ""
+  },
+  "docs/agents/README.md": {
+    "mtime": 1785021033.1547418,
+    "ast_hash": "a65e7102c64a1e77a27061faf2416b0b",
+    "semantic_hash": ""
+  },
+  "docs/agents/affiliates-agent.md": {
+    "mtime": 1785021033.1327095,
+    "ast_hash": "4e64e460b0118715ce92bfc4f1da68a0",
+    "semantic_hash": ""
+  },
+  "docs/agents/bugfix.md": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "1127f16c8992b146bca71ee2bd1fc413",
+    "semantic_hash": ""
+  },
+  "docs/agents/data-sync.md": {
+    "mtime": 1785021033.1402278,
+    "ast_hash": "44036748b42553c76b037520dddd70f1",
+    "semantic_hash": ""
+  },
+  "docs/agents/docs-keeper.md": {
+    "mtime": 1785021033.1497414,
+    "ast_hash": "e3efd8471028d9d6d9604398ba743573",
+    "semantic_hash": ""
+  },
+  "docs/agents/feature-dev.md": {
+    "mtime": 1785021033.1282005,
+    "ast_hash": "931f1805eacf16a5141b13c7ed2fc945",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/architecture.md": {
+    "mtime": 1787418677.0517075,
+    "ast_hash": "99a67af4b793077b616b2b81dcadd108",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/conventions.md": {
+    "mtime": 1785021033.155742,
+    "ast_hash": "358d8a3109ad4c1f8e6335d11e0bdc21",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/data-model.md": {
+    "mtime": 1785021033.1547418,
+    "ast_hash": "3ebf8c89e52f4976645396b035a8de0e",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/integrations.md": {
+    "mtime": 1785021033.1282005,
+    "ast_hash": "7ccd2aecc3d462c6678d2156f790fded",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/overview.md": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "11034dcaff96f4286b7b0cec1bb7939f",
+    "semantic_hash": ""
+  },
+  "docs/specs/affiliates.md": {
+    "mtime": 1785021033.1382227,
+    "ast_hash": "a31b8ddcdac325fd8b3a4465158d0fd5",
+    "semantic_hash": ""
+  },
+  "docs/specs/mvp.md": {
+    "mtime": 1785021033.1357112,
+    "ast_hash": "a48510f967ee21b77717108b057cae2b",
+    "semantic_hash": ""
+  },
+  "docs/specs/roadmap.md": {
+    "mtime": 1785021033.1337109,
+    "ast_hash": "e2e391277355b3bbd6f87ee9bff2929b",
+    "semantic_hash": ""
+  },
+  ".github/modernize/java-upgrade/hooks/fd313fc8-81d6-4b63-ae89-10e74455e2b2.json": {
+    "mtime": 1787419482.7821689,
+    "ast_hash": "3eba9d33bc9121b2823d07d39c7b3c50",
+    "semantic_hash": ""
+  },
+  ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.ps1": {
+    "mtime": 1787418861.5239093,
+    "ast_hash": "9ecf230451dfd20ff4e0a2a01e80a4e6",
+    "semantic_hash": ""
+  },
+  ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.sh": {
+    "mtime": 1787418861.5239093,
+    "ast_hash": "e25ae501603ce6bf738198f5ce32ba83",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/hooks/scripts/recordToolUse.ps1": {
+    "mtime": 1787418854.6236675,
+    "ast_hash": "9ecf230451dfd20ff4e0a2a01e80a4e6",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/hooks/scripts/recordToolUse.sh": {
+    "mtime": 1787418854.6226664,
+    "ast_hash": "e25ae501603ce6bf738198f5ce32ba83",
+    "semantic_hash": ""
+  },
+  "back-end/pom.xml": {
+    "mtime": 1787419402.6238995,
+    "ast_hash": "9c198a5e652257828a795ab6b368db81",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/DropdayApiApplication.java": {
+    "mtime": 1787412979.2034888,
+    "ast_hash": "acbc6f5a700dd9193532e14b2170d109",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/config/OpenApiConfig.java": {
+    "mtime": 1787418677.0537074,
+    "ast_hash": "ed0d88f11a63d89a5943f915fc259e82",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/config/WebConfig.java": {
+    "mtime": 1787412979.206097,
+    "ast_hash": "920270024a94c03c8fc171078a10aa95",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/controller/GameController.java": {
+    "mtime": 1787419496.827204,
+    "ast_hash": "fe568db869ea64271cae672ca74a13cf",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/model/Game.java": {
+    "mtime": 1787420133.6246517,
+    "ast_hash": "6be24f4e38b24a79e399c3ed2a70bb26",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/model/GameResponse.java": {
+    "mtime": 1787419496.828204,
+    "ast_hash": "50d995d628233e9a0e052a661b00fec3",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/repository/GameRepository.java": {
+    "mtime": 1787419496.828204,
+    "ast_hash": "7f043ca4829c997cfa588246d2a0facd",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/java/com/dropday/api/service/GameService.java": {
+    "mtime": 1787419496.8261979,
+    "ast_hash": "68def3bd0178667b3f610b4937218b05",
+    "semantic_hash": ""
+  },
+  "back-end/src/test/java/com/dropday/api/service/GameServiceTest.java": {
+    "mtime": 1787419496.8261979,
+    "ast_hash": "d9d8dd708510d5d5eedd61073fe57824",
+    "semantic_hash": ""
+  },
+  "front-end/eslint.config.mjs": {
+    "mtime": 1785011783.9390838,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": ""
+  },
+  "front-end/next.config.ts": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "3ee5f61b13e3b014ff90882cc3d58233",
+    "semantic_hash": ""
+  },
+  "front-end/package.json": {
+    "mtime": 1787418677.0487072,
+    "ast_hash": "2bcc8fb80645b1707f76cf02a45f5911",
+    "semantic_hash": ""
+  },
+  "front-end/postcss.config.mjs": {
+    "mtime": 1785011783.9492042,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": ""
+  },
+  "front-end/prisma/migrations/20260725210219_init_auth_and_games/migration.sql": {
+    "mtime": 1785013339.397426,
+    "ast_hash": "574779a50fdd7b7d3b6b72fccce2c7a9",
+    "semantic_hash": ""
+  },
+  "front-end/prisma/migrations/20260725212511_user_profile_wishlist_comments/migration.sql": {
+    "mtime": 1785014711.988096,
+    "ast_hash": "9025bd47f18500a79115a60189eddb95",
+    "semantic_hash": ""
+  },
+  "front-end/prisma/migrations/20260725213407_add_metacritic/migration.sql": {
+    "mtime": 1785015247.818334,
+    "ast_hash": "292e0cc528c313394f6d92fbff8f2089",
+    "semantic_hash": ""
+  },
+  "front-end/prisma/migrations/20260725214131_metacritic_user_and_url/migration.sql": {
+    "mtime": 1785015691.8632455,
+    "ast_hash": "d86db3f53f4046a1ab042da05f56830f",
+    "semantic_hash": ""
+  },
+  "front-end/scripts/check-slugs.mts": {
+    "mtime": 1785021033.1592565,
+    "ast_hash": "fb33c0f2ccb65fd365abcec8e4c9fecc",
+    "semantic_hash": ""
+  },
+  "front-end/scripts/run-refresh-job.mts": {
+    "mtime": 1785021033.1347098,
+    "ast_hash": "6214c78960c9fd5c9fe632e243f41f47",
+    "semantic_hash": ""
+  },
+  "front-end/scripts/seed-games-from-cache.mts": {
+    "mtime": 1785021033.155742,
+    "ast_hash": "c7a9d9a0e9391dbf75db5bebd22f8ecf",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/api/auth/[...nextauth]/route.ts": {
+    "mtime": 1785021033.1402278,
+    "ast_hash": "64f6d6799ab87d3850d5c17b77ad8345",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/api/cron/refresh/route.ts": {
+    "mtime": 1787420621.6986234,
+    "ast_hash": "6f2e3ebfe170c84253b2b2ab15e3ef66",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/api/games/[id]/engagement/route.ts": {
+    "mtime": 1785021033.1282005,
+    "ast_hash": "53f2a9614bcd74c58976ebdd7118a500",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/api/releases/route.ts": {
+    "mtime": 1785021033.1547418,
+    "ast_hash": "9100f20a855bfeee54e9618a503a122d",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/conta/page.tsx": {
+    "mtime": 1785021033.1592565,
+    "ast_hash": "f81d7db67df28d15b001047ae53d5863",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/dia/[date]/page.tsx": {
+    "mtime": 1785021033.1271951,
+    "ast_hash": "6395f3ad762f52dfcf6159483450b95f",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/jogo/[id]/page.tsx": {
+    "mtime": 1785021033.1372166,
+    "ast_hash": "5cd76e97430d212c43f75c2c18b1b910",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/layout.tsx": {
+    "mtime": 1785021033.1327095,
+    "ast_hash": "37d3bc2fe7249f43672c5ca9087e7d01",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/loading.tsx": {
+    "mtime": 1785021033.1271951,
+    "ast_hash": "94d8626ee2318464c2ba5e5e747be9e8",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/login/page.tsx": {
+    "mtime": 1785021033.1256928,
+    "ast_hash": "eebb00ad6cfa95861d066ffbb4b09115",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/page.tsx": {
+    "mtime": 1787418677.0517075,
+    "ast_hash": "1508515105200dae9b5b76bd47e1accd",
+    "semantic_hash": ""
+  },
+  "front-end/src/auth.ts": {
+    "mtime": 1785021033.1292007,
+    "ast_hash": "3f1ec6147143d4739becc427d996193c",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/BuyLinks.tsx": {
+    "mtime": 1785021033.1337109,
+    "ast_hash": "e6a1c0a8d0efee27a53447f56bfdd9c2",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/CalendarGrid.tsx": {
+    "mtime": 1787421638.6751688,
+    "ast_hash": "aad4b2a2af011ee514354be079ab073a",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/DayReleases.tsx": {
+    "mtime": 1785021033.1592565,
+    "ast_hash": "d77b96b726ceb1c45e5a8e91f1a52338",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/GameDetail.tsx": {
+    "mtime": 1785021033.1256928,
+    "ast_hash": "6bad5c71c091041d93839731c9897d74",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/GameDetailLoader.tsx": {
+    "mtime": 1785021033.155742,
+    "ast_hash": "b8a21b3a57c09e475b999de640c02a22",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/GamePageActions.tsx": {
+    "mtime": 1785021033.1292007,
+    "ast_hash": "1a6216274753dd5953726b0b818766f8",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/MetacriticBadge.tsx": {
+    "mtime": 1785021033.1402278,
+    "ast_hash": "4ab7008ee208b1a98933a9729b01850b",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/PlatformFilters.tsx": {
+    "mtime": 1785021033.1292007,
+    "ast_hash": "fc527ebc675abdd96e50b2ede051b5a3",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/ProfileForm.tsx": {
+    "mtime": 1785021033.1357112,
+    "ast_hash": "ce2a987dee14c5f0d570976c2a3cf30b",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/ReleaseCalendar.tsx": {
+    "mtime": 1787420919.7703793,
+    "ast_hash": "0df3609b6fe9eb267e5c7217c84adaab",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/ReleaseStatusBadge.tsx": {
+    "mtime": 1785021033.1547418,
+    "ast_hash": "e1d7e6941b459213bf5e25a284b3bfee",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/SiteFooter.tsx": {
+    "mtime": 1785021033.1357112,
+    "ast_hash": "93f2972ec90aa8a273e26edb510152bd",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/SiteHeader.tsx": {
+    "mtime": 1787421638.6751688,
+    "ast_hash": "10a116191d1a28a97b296d2c106f25bf",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/WishlistPanel.tsx": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "54b101b1a1311d8283e3bb2f8a297079",
+    "semantic_hash": ""
+  },
+  "front-end/src/instrumentation.ts": {
+    "mtime": 1785021033.1357112,
+    "ast_hash": "f6283bc4927f39f4293099cbafebc2dd",
+    "semantic_hash": ""
+  },
+  "front-end/src/jobs/refresh-releases.ts": {
+    "mtime": 1787420621.6986234,
+    "ast_hash": "43061fa4bd2b163a864f221b661fd793",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/affiliates.ts": {
+    "mtime": 1787420664.6453693,
+    "ast_hash": "e5ba963d49155030e9d0b625c66a5fa0",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/auth-actions.ts": {
+    "mtime": 1785021033.1497414,
+    "ast_hash": "da4bb718b5d3cccc43cefbe50ee44e46",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/backend-api.ts": {
+    "mtime": 1787418677.0517075,
+    "ast_hash": "6a0f9630598631abe4f2af733ece436e",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/calendar.ts": {
+    "mtime": 1785021033.155742,
+    "ast_hash": "ec3455680515aaaaaa8b8cb0a9c4c73b",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/metacritic-slugs.ts": {
+    "mtime": 1785021033.1547418,
+    "ast_hash": "95ece7d64adc5cadbbd16064701c2171",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/metacritic.ts": {
+    "mtime": 1785021033.1592565,
+    "ast_hash": "2ee4a1e75ce85e9a5f925aba94338d79",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/params.ts": {
+    "mtime": 1785021033.130705,
+    "ast_hash": "a14515449083e477f1ec338220f5dc71",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/platform-overrides.ts": {
+    "mtime": 1785021033.1487377,
+    "ast_hash": "79ccb03c00a78d5e5960837d2b57d7c3",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/prisma.ts": {
+    "mtime": 1785021033.1337109,
+    "ast_hash": "7128e878cc94f9c4a31534dfbf0b2c79",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/rawg.ts": {
+    "mtime": 1785021033.1372166,
+    "ast_hash": "b0acc71c8b46ba17f862d45844166069",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/releases-store.ts": {
+    "mtime": 1785021033.126691,
+    "ast_hash": "f8e28055cb9220ca436d5aa8b6e38be8",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/releases.ts": {
+    "mtime": 1785021033.1402278,
+    "ast_hash": "42eaa7991609f383fa124be65b9440b2",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/stores.ts": {
+    "mtime": 1785021033.1282005,
+    "ast_hash": "8e7e21960fdff1bed4c35e829841abd8",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/sync-games.ts": {
+    "mtime": 1785021033.1347098,
+    "ast_hash": "db2faa1e7c9e5e008848a60b0593a276",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/types.ts": {
+    "mtime": 1785021033.130705,
+    "ast_hash": "d70fb97c0cb473310cb8cc6d07595153",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/user-actions.ts": {
+    "mtime": 1785021033.1497414,
+    "ast_hash": "9ce1cc12202b624c55e995313b123a16",
+    "semantic_hash": ""
+  },
+  "front-end/src/types/next-auth.d.ts": {
+    "mtime": 1785021033.1382227,
+    "ast_hash": "4ef2b6c99df3c7e4df63d41c7410c6b5",
+    "semantic_hash": ""
+  },
+  "front-end/tsconfig.json": {
+    "mtime": 1785021033.1292007,
+    "ast_hash": "e97971fc5db9e40c615c15c479fe2dad",
+    "semantic_hash": ""
+  },
+  ".github/agents/dropday-developer.agent.md": {
+    "mtime": 1787418677.0517075,
+    "ast_hash": "97e39144573c68d0e936a9073e04b765",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/20260822171452/plan.md": {
+    "mtime": 1787419402.6233895,
+    "ast_hash": "5ec584e6998d2dbe29dfde0076dbc4ca",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/20260822171452/progress.md": {
+    "mtime": 1787419402.6238995,
+    "ast_hash": "39d24a92c676de69c903afaf0882f27e",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/20260822171452/summary.md": {
+    "mtime": 1787419402.6409664,
+    "ast_hash": "7f9377ff514a140067086d7d76265258",
+    "semantic_hash": ""
+  },
+  "back-end/README.md": {
+    "mtime": 1787418677.0507076,
+    "ast_hash": "b5ad3b88663f5931cb041ed73f49ab5e",
+    "semantic_hash": ""
+  },
+  "back-end/src/main/resources/application.yml": {
+    "mtime": 1787420263.68058,
+    "ast_hash": "911f475b083c471067d38c91ee8ecfbf",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/development-workflow.md": {
+    "mtime": 1787418677.0517075,
+    "ast_hash": "08288a27ce04720b4d7854751074553e",
+    "semantic_hash": ""
+  },
+  "front-end/public/file.svg": {
+    "mtime": 1785011783.9522834,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "front-end/public/globe.svg": {
+    "mtime": 1785011783.9572835,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "front-end/public/next.svg": {
+    "mtime": 1785011783.961791,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "front-end/public/vercel.svg": {
+    "mtime": 1785011783.965791,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "front-end/public/window.svg": {
+    "mtime": 1785011783.9702916,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  "back-end/src/test/java/com/dropday/api/controller/GameControllerTest.java": {
+    "mtime": 1787420036.5520704,
+    "ast_hash": "860046f275236cec68717b372b05ad69",
+    "semantic_hash": ""
+  },
+  "back-end/src/test/java/com/dropday/api/model/GameResponseTest.java": {
+    "mtime": 1787419663.4793928,
+    "ast_hash": "41b522e607a7a58e9af0646668df9ecc",
+    "semantic_hash": ""
+  },
+  "back-end/.github/modernize/java-upgrade/20260822171452/generate_tests.md": {
+    "mtime": 1787419663.4793928,
+    "ast_hash": "a2c2942c873d30d0168f26193ef154d9",
+    "semantic_hash": ""
+  },
+  "front-end/vercel.json": {
+    "mtime": 1787420621.6986234,
+    "ast_hash": "5d6e2d06133033d231a85ddf339803a1",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,25 @@
+---
+description: DropDay project guidance — docs, agents, and conventions
+alwaysApply: true
+---
+
+# DropDay
+
+Game release calendar (2026). Project docs live in `docs/`.
+
+## Before substantial work
+
+1. Prefer Graphify (`graphify query/path/explain`) when exploring — see `.cursor/rules/graphify.mdc`
+2. Read relevant files under `docs/knowledge/` and `docs/specs/`
+3. Use project skills in `.cursor/skills/dropday-*` when applicable
+
+## Hard rules
+
+- Do not overwrite enriched Metacritic scores with RAWG nulls
+- Do not nest interactive links inside calendar day `Link` cells
+- Do not commit `.env.local` secrets
+- Shopee affiliate: waiting on approval — do not invent tracking IDs
+
+## Agent personas
+
+See `docs/agents/README.md` (feature-dev, bugfix, data-sync, affiliates, docs-keeper).

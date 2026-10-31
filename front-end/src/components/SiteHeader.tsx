@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { auth } from "@/auth";
 import { logout } from "@/lib/auth-actions";
-import { CALENDAR_YEAR } from "@/lib/types";
+import { Suspense } from "react";
+import { SiteHeaderYear } from "@/components/SiteHeaderYear";
 
 export async function SiteHeader() {
   const session = await auth();
@@ -19,7 +20,9 @@ export async function SiteHeader() {
               DropDay
             </span>
             <span className="block text-[10px] font-semibold tracking-[0.2em] text-[var(--muted)] uppercase">
-              Game releases · {CALENDAR_YEAR}
+              <Suspense fallback="Game releases">
+                <SiteHeaderYear />
+              </Suspense>
             </span>
           </span>
         </Link>

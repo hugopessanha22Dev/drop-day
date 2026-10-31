@@ -1279,7 +1279,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_scripts_check_slugs",
-      "community": 0,
+      "community": 3,
       "norm_label": "check-slugs.mts"
     },
     {
@@ -1289,7 +1289,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_scripts_check_slugs_prisma",
-      "community": 0,
+      "community": 3,
       "norm_label": "prisma"
     },
     {
@@ -1489,7 +1489,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_app_conta_page",
-      "community": 9,
+      "community": 56,
       "norm_label": "page.tsx"
     },
     {
@@ -1499,7 +1499,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "front_end_src_app_conta_page_metadata",
-      "community": 9,
+      "community": 56,
       "norm_label": "metadata"
     },
     {
@@ -1509,7 +1509,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "front_end_src_app_conta_page_searchparams",
-      "community": 9,
+      "community": 56,
       "norm_label": "searchparams"
     },
     {
@@ -1519,7 +1519,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "front_end_src_app_conta_page_contapage",
-      "community": 9,
+      "community": 56,
       "norm_label": "contapage()"
     },
     {
@@ -1569,7 +1569,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page",
-      "community": 0,
+      "community": 1,
       "norm_label": "page.tsx"
     },
     {
@@ -1579,7 +1579,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_params",
-      "community": 0,
+      "community": 1,
       "norm_label": "params"
     },
     {
@@ -1589,7 +1589,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_torelease",
-      "community": 0,
+      "community": 1,
       "norm_label": "torelease()"
     },
     {
@@ -1599,7 +1599,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_gamepage",
-      "community": 0,
+      "community": 1,
       "norm_label": "gamepage()"
     },
     {
@@ -1779,7 +1779,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks",
-      "community": 0,
+      "community": 1,
       "norm_label": "buylinks.tsx"
     },
     {
@@ -1789,7 +1789,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_props",
-      "community": 0,
+      "community": 1,
       "norm_label": "props"
     },
     {
@@ -1799,7 +1799,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_linkrow",
-      "community": 0,
+      "community": 1,
       "norm_label": "linkrow()"
     },
     {
@@ -1809,7 +1809,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_buylinks",
-      "community": 0,
+      "community": 1,
       "norm_label": "buylinks()"
     },
     {
@@ -1919,7 +1919,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "front_end_src_components_gamedetail_commentview",
-      "community": 1,
+      "community": 56,
       "norm_label": "commentview"
     },
     {
@@ -1939,7 +1939,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "front_end_src_components_gamedetail_gamedetail",
-      "community": 1,
+      "community": 56,
       "norm_label": "gamedetail()"
     },
     {
@@ -1999,7 +1999,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_gamepageactions",
-      "community": 1,
+      "community": 56,
       "norm_label": "gamepageactions.tsx"
     },
     {
@@ -2009,7 +2009,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "front_end_src_components_gamepageactions_props",
-      "community": 1,
+      "community": 56,
       "norm_label": "props"
     },
     {
@@ -2019,7 +2019,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_components_gamepageactions_gamepageactions",
-      "community": 1,
+      "community": 56,
       "norm_label": "gamepageactions()"
     },
     {
@@ -2119,7 +2119,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_profileform",
-      "community": 9,
+      "community": 56,
       "norm_label": "profileform.tsx"
     },
     {
@@ -2129,7 +2129,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "front_end_src_components_profileform_profile",
-      "community": 9,
+      "community": 56,
       "norm_label": "profile"
     },
     {
@@ -2139,7 +2139,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "front_end_src_components_profileform_props",
-      "community": 9,
+      "community": 56,
       "norm_label": "props"
     },
     {
@@ -2149,7 +2149,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_components_profileform_saveprofile",
-      "community": 9,
+      "community": 56,
       "norm_label": "saveprofile()"
     },
     {
@@ -2159,7 +2159,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "front_end_src_components_profileform_field",
-      "community": 9,
+      "community": 56,
       "norm_label": "field()"
     },
     {
@@ -2169,7 +2169,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "front_end_src_components_profileform_profileform",
-      "community": 9,
+      "community": 56,
       "norm_label": "profileform()"
     },
     {
@@ -2309,7 +2309,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "front_end_src_components_wishlistpanel_wishlistpanel",
-      "community": 1,
+      "community": 56,
       "norm_label": "wishlistpanel()"
     },
     {
@@ -2429,7 +2429,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates",
-      "community": 0,
+      "community": 60,
       "norm_label": "affiliates.ts"
     },
     {
@@ -2439,7 +2439,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_affiliateenv",
-      "community": 0,
+      "community": 60,
       "norm_label": "affiliateenv()"
     },
     {
@@ -2449,7 +2449,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_searchquery",
-      "community": 0,
+      "community": 60,
       "norm_label": "searchquery()"
     },
     {
@@ -2459,7 +2459,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_amazonaffiliatelink",
-      "community": 0,
+      "community": 60,
       "norm_label": "amazonaffiliatelink()"
     },
     {
@@ -2469,7 +2469,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_shopeeaffiliatelink",
-      "community": 0,
+      "community": 60,
       "norm_label": "shopeeaffiliatelink()"
     },
     {
@@ -2479,7 +2479,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_getaffiliatebuylinks",
-      "community": 0,
+      "community": 60,
       "norm_label": "getaffiliatebuylinks()"
     },
     {
@@ -2489,7 +2489,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_affiliatesconfigured",
-      "community": 0,
+      "community": 60,
       "norm_label": "affiliatesconfigured()"
     },
     {
@@ -2529,7 +2529,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api",
-      "community": 1,
+      "community": 58,
       "norm_label": "backend-api.ts"
     },
     {
@@ -2539,7 +2539,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_backendgame",
-      "community": 1,
+      "community": 58,
       "norm_label": "backendgame"
     },
     {
@@ -2549,7 +2549,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_backendpage",
-      "community": 1,
+      "community": 58,
       "norm_label": "backendpage"
     },
     {
@@ -2559,7 +2559,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_supportedplatforms",
-      "community": 1,
+      "community": 58,
       "norm_label": "supportedplatforms"
     },
     {
@@ -2569,7 +2569,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_toplatformkey",
-      "community": 1,
+      "community": 58,
       "norm_label": "toplatformkey()"
     },
     {
@@ -2579,7 +2579,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_togamerelease",
-      "community": 1,
+      "community": 58,
       "norm_label": "togamerelease()"
     },
     {
@@ -2589,7 +2589,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_monthdaterange",
-      "community": 1,
+      "community": 58,
       "norm_label": "monthdaterange()"
     },
     {
@@ -2599,7 +2599,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_getgamesfrombackend",
-      "community": 1,
+      "community": 58,
       "norm_label": "getgamesfrombackend()"
     },
     {
@@ -2739,7 +2739,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "front_end_src_lib_metacritic_metacriticgameurl",
-      "community": 0,
+      "community": 1,
       "norm_label": "metacriticgameurl()"
     },
     {
@@ -2913,14 +2913,34 @@
       "norm_label": "prisma.ts"
     },
     {
-      "label": "globalForPrisma",
+      "label": "developmentDatasourceUrl()",
       "file_type": "code",
       "source_file": "front-end/src/lib/prisma.ts",
       "source_location": "L3",
       "_origin": "ast",
+      "id": "front_end_src_lib_prisma_developmentdatasourceurl",
+      "community": 9,
+      "norm_label": "developmentdatasourceurl()"
+    },
+    {
+      "label": "globalForPrisma",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/prisma.ts",
+      "source_location": "L14",
+      "_origin": "ast",
       "id": "front_end_src_lib_prisma_globalforprisma",
       "community": 9,
       "norm_label": "globalforprisma"
+    },
+    {
+      "label": "datasourceUrl",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/prisma.ts",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "front_end_src_lib_prisma_datasourceurl",
+      "community": 9,
+      "norm_label": "datasourceurl"
     },
     {
       "label": "rawg.ts",
@@ -3209,7 +3229,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_stores",
-      "community": 0,
+      "community": 1,
       "norm_label": "stores.ts"
     },
     {
@@ -3219,7 +3239,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_store_meta",
-      "community": 0,
+      "community": 1,
       "norm_label": "store_meta"
     },
     {
@@ -3229,7 +3249,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_rawgstorerow",
-      "community": 0,
+      "community": 1,
       "norm_label": "rawgstorerow"
     },
     {
@@ -3239,7 +3259,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_rawgstoresresponse",
-      "community": 0,
+      "community": 1,
       "norm_label": "rawgstoresresponse"
     },
     {
@@ -3249,7 +3269,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_normalizeurl",
-      "community": 0,
+      "community": 1,
       "norm_label": "normalizeurl()"
     },
     {
@@ -3259,7 +3279,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_parsestorelinks",
-      "community": 0,
+      "community": 1,
       "norm_label": "parsestorelinks()"
     },
     {
@@ -3269,7 +3289,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_fetchrawgstorelinks",
-      "community": 0,
+      "community": 1,
       "norm_label": "fetchrawgstorelinks()"
     },
     {
@@ -3279,7 +3299,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_fallbackstoresearches",
-      "community": 0,
+      "community": 1,
       "norm_label": "fallbackstoresearches()"
     },
     {
@@ -3289,7 +3309,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games",
-      "community": 0,
+      "community": 1,
       "norm_label": "sync-games.ts"
     },
     {
@@ -3319,7 +3339,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_ensuregamemetacriticscores",
-      "community": 0,
+      "community": 1,
       "norm_label": "ensuregamemetacriticscores()"
     },
     {
@@ -3329,7 +3349,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_ensuregamestorelinks",
-      "community": 0,
+      "community": 1,
       "norm_label": "ensuregamestorelinks()"
     },
     {
@@ -3339,7 +3359,7 @@
       "source_location": "L198",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_enrichstorelinks",
-      "community": 3,
+      "community": 1,
       "norm_label": "enrichstorelinks()"
     },
     {
@@ -3349,7 +3369,7 @@
       "source_location": "L224",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_getgamesfromdatabase",
-      "community": 5,
+      "community": 1,
       "norm_label": "getgamesfromdatabase()"
     },
     {
@@ -3369,7 +3389,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_types_platformkey",
-      "community": 0,
+      "community": 1,
       "norm_label": "platformkey"
     },
     {
@@ -3389,7 +3409,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "front_end_src_lib_types_storelink",
-      "community": 0,
+      "community": 1,
       "norm_label": "storelink"
     },
     {
@@ -3419,7 +3439,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions",
-      "community": 1,
+      "community": 56,
       "norm_label": "user-actions.ts"
     },
     {
@@ -3429,7 +3449,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_requireuserid",
-      "community": 1,
+      "community": 56,
       "norm_label": "requireuserid()"
     },
     {
@@ -3439,7 +3459,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_clean",
-      "community": 1,
+      "community": 56,
       "norm_label": "clean()"
     },
     {
@@ -3449,7 +3469,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_updateprofile",
-      "community": 1,
+      "community": 56,
       "norm_label": "updateprofile()"
     },
     {
@@ -3459,7 +3479,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_ensuregameindatabase",
-      "community": 1,
+      "community": 56,
       "norm_label": "ensuregameindatabase()"
     },
     {
@@ -3469,7 +3489,7 @@
       "source_location": "L87",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_togglewishlist",
-      "community": 1,
+      "community": 56,
       "norm_label": "togglewishlist()"
     },
     {
@@ -3479,7 +3499,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_removefromwishlist",
-      "community": 1,
+      "community": 56,
       "norm_label": "removefromwishlist()"
     },
     {
@@ -3489,7 +3509,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_updatewishlistnote",
-      "community": 1,
+      "community": 56,
       "norm_label": "updatewishlistnote()"
     },
     {
@@ -3499,7 +3519,7 @@
       "source_location": "L130",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_addgamecomment",
-      "community": 1,
+      "community": 56,
       "norm_label": "addgamecomment()"
     },
     {
@@ -3509,7 +3529,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_deletegamecomment",
-      "community": 1,
+      "community": 56,
       "norm_label": "deletegamecomment()"
     },
     {
@@ -3519,7 +3539,7 @@
       "source_location": "L157",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_isgamewishlisted",
-      "community": 1,
+      "community": 56,
       "norm_label": "isgamewishlisted()"
     },
     {
@@ -3529,7 +3549,7 @@
       "source_location": "L168",
       "_origin": "ast",
       "id": "front_end_src_lib_user_actions_getgamecomments",
-      "community": 1,
+      "community": 56,
       "norm_label": "getgamecomments()"
     },
     {
@@ -13067,7 +13087,27 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/prisma.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "front_end_src_lib_prisma",
+      "target": "front_end_src_lib_prisma_datasourceurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/prisma.ts",
       "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_lib_prisma",
+      "target": "front_end_src_lib_prisma_developmentdatasourceurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/prisma.ts",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "front_end_src_lib_prisma",
       "target": "front_end_src_lib_prisma_globalforprisma",

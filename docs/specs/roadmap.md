@@ -1,5 +1,9 @@
 # Roadmap
 
+## Concluído
+
+- [x] Calendário para 2026 e 2027 com seletor de ano e cache isolado por ano
+
 ## Agora / bloqueado
 
 1. **Shopee afiliado** — aguardar aprovação; depois só env + teste

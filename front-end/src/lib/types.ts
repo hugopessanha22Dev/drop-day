@@ -80,4 +80,15 @@ export const ALL_PLATFORMS: PlatformKey[] = [
   "switch2",
 ];
 
-export const CALENDAR_YEAR = 2026;
+export const SUPPORTED_YEARS = [2026, 2027] as const;
+
+export function isSupportedYear(
+  year: number,
+): year is (typeof SUPPORTED_YEARS)[number] {
+  return SUPPORTED_YEARS.some((supportedYear) => supportedYear === year);
+}
+
+export function getDefaultYear(): (typeof SUPPORTED_YEARS)[number] {
+  const currentYear = new Date().getFullYear();
+  return isSupportedYear(currentYear) ? currentYear : SUPPORTED_YEARS[0];
+}

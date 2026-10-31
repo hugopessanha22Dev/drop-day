@@ -1,8 +1,19 @@
 import {
   ALL_PLATFORMS,
-  CALENDAR_YEAR,
+  getDefaultYear,
+  isSupportedYear,
   type PlatformKey,
 } from "./types";
+
+export function parseYearParam(
+  value: string | null | undefined,
+): number | null {
+  if (value == null) return getDefaultYear();
+  if (!/^\d{4}$/.test(value)) return null;
+
+  const year = Number(value);
+  return isSupportedYear(year) ? year : null;
+}
 
 export function parsePlatformsParam(
   value: string | null | undefined,
@@ -19,7 +30,36 @@ export function platformsToParam(platforms: PlatformKey[]): string {
   return platforms.join(",");
 }
 
-/** Validate YYYY-MM-DD within CALENDAR_YEAR */
+export function defaultCalendarMonth(year: number, now = new Date()): number {
+  return year === now.getFullYear() ? now.getMonth() + 1 : 1;
+}
+
+export function calendarHref(
+  year: number,
+  month: number,
+  platforms: PlatformKey[],
+): string {
+  const params = new URLSearchParams({
+    year: String(year),
+    month: String(month),
+    platforms: platformsToParam(platforms),
+  });
+  return `/?${params.toString()}`;
+}
+
+export function dayHref(
+  date: string,
+  year: number,
+  platforms: PlatformKey[],
+): string {
+  const params = new URLSearchParams({
+    year: String(year),
+    platforms: platformsToParam(platforms),
+  });
+  return `/dia/${date}?${params.toString()}`;
+}
+
+/** Validate YYYY-MM-DD within a supported calendar year */
 export function parseDayParam(
   value: string,
 ): { year: number; month: number; day: number; iso: string } | null {
@@ -28,7 +68,7 @@ export function parseDayParam(
   const year = Number(match[1]);
   const month = Number(match[2]);
   const day = Number(match[3]);
-  if (year !== CALENDAR_YEAR || month < 1 || month > 12 || day < 1 || day > 31) {
+  if (!isSupportedYear(year) || month < 1 || month > 12 || day < 1 || day > 31) {
     return null;
   }
   const date = new Date(year, month - 1, day);

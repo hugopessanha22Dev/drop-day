@@ -1,21 +1,31 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getMonthReleases } from "@/lib/releases";
 import {
-  ALL_PLATFORMS,
-  CALENDAR_YEAR,
-  type PlatformKey,
-} from "@/lib/types";
-
-function parsePlatforms(value: string | null): PlatformKey[] {
-  if (!value) return [...ALL_PLATFORMS];
-  const parts = value.split(",").map((p) => p.trim().toLowerCase());
-  const valid = parts.filter((p): p is PlatformKey =>
-    ALL_PLATFORMS.includes(p as PlatformKey),
-  );
-  return valid.length > 0 ? valid : [...ALL_PLATFORMS];
-}
+  defaultCalendarMonth,
+  parsePlatformsParam,
+  parseYearParam,
+} from "@/lib/params";
+import { SUPPORTED_YEARS } from "@/lib/types";
 
 export async function GET(request: NextRequest) {
+  const { searchParams } = request.nextUrl;
+  const year = parseYearParam(searchParams.get("year"));
+  if (year === null) {
+    return NextResponse.json(
+      { error: `Ano inválido. Anos válidos: ${SUPPORTED_YEARS.join(", ")}.` },
+      { status: 400 },
+    );
+  }
+
+  const defaultMonth = defaultCalendarMonth(year);
+  const month = Number(searchParams.get("month") ?? defaultMonth);
+  if (!Number.isInteger(month) || month < 1 || month > 12) {
+    return NextResponse.json(
+      { error: "Mês inválido. Informe um mês entre 1 e 12." },
+      { status: 400 },
+    );
+  }
+
   const apiKey = process.env.RAWG_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
@@ -27,24 +37,7 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  const { searchParams } = request.nextUrl;
-  const year = Number(searchParams.get("year") ?? CALENDAR_YEAR);
-  const month = Number(searchParams.get("month") ?? new Date().getMonth() + 1);
-  const platforms = parsePlatforms(searchParams.get("platforms"));
-
-  if (
-    !Number.isInteger(year) ||
-    year !== CALENDAR_YEAR ||
-    !Number.isInteger(month) ||
-    month < 1 ||
-    month > 12
-  ) {
-    return NextResponse.json(
-      { error: `Ano deve ser ${CALENDAR_YEAR} e mês entre 1 e 12.` },
-      { status: 400 },
-    );
-  }
-
+  const platforms = parsePlatformsParam(searchParams.get("platforms"));
   try {
     const result = await getMonthReleases({
       year,

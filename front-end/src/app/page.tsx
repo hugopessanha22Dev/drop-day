@@ -1,22 +1,21 @@
 import { ReleaseCalendar } from "@/components/ReleaseCalendar";
 import { getGamesFromBackend } from "@/lib/backend-api";
 import { getMonthReleases } from "@/lib/releases";
-import { parsePlatformsParam } from "@/lib/params";
 import {
-  CALENDAR_YEAR,
-  type GameRelease,
-  type PlatformKey,
-} from "@/lib/types";
+  defaultCalendarMonth,
+  parsePlatformsParam,
+  parseYearParam,
+} from "@/lib/params";
+import { getDefaultYear, type GameRelease, type PlatformKey } from "@/lib/types";
 
 type SearchParams = Promise<{
+  year?: string;
   month?: string;
   platforms?: string;
 }>;
 
-function parseMonth(value: string | undefined): number {
-  const now = new Date();
-  const fallback =
-    now.getFullYear() === CALENDAR_YEAR ? now.getMonth() + 1 : 1;
+function parseMonth(value: string | undefined, year: number): number {
+  const fallback = defaultCalendarMonth(year);
   const month = Number(value ?? fallback);
   if (!Number.isInteger(month) || month < 1 || month > 12) return fallback;
   return month;
@@ -28,7 +27,8 @@ export default async function Home({
   searchParams: SearchParams;
 }) {
   const params = await searchParams;
-  const month = parseMonth(params.month);
+  const year = parseYearParam(params.year) ?? getDefaultYear();
+  const month = parseMonth(params.month, year);
   const platforms: PlatformKey[] = parsePlatformsParam(params.platforms);
 
   let games: GameRelease[] = [];
@@ -39,7 +39,7 @@ export default async function Home({
   const apiKey = process.env.RAWG_API_KEY;
   if (backendApiUrl) {
     try {
-      const result = await getGamesFromBackend(backendApiUrl, CALENDAR_YEAR, month);
+      const result = await getGamesFromBackend(backendApiUrl, year, month);
       games = result.games;
       updatedAt = result.updatedAt;
     } catch (err) {
@@ -51,7 +51,7 @@ export default async function Home({
   } else {
     try {
       const result = await getMonthReleases({
-        year: CALENDAR_YEAR,
+        year,
         month,
         platforms,
         apiKey,
@@ -66,6 +66,7 @@ export default async function Home({
 
   return (
     <ReleaseCalendar
+      year={year}
       month={month}
       platforms={platforms}
       games={games}

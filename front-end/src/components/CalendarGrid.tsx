@@ -5,9 +5,10 @@ import Link from "next/link";
 import { MetacriticBadge } from "@/components/MetacriticBadge";
 import { PLATFORM_META, type GameRelease, type PlatformKey } from "@/lib/types";
 import { isGameReleased } from "@/lib/calendar";
-import { platformsToParam } from "@/lib/params";
+import { dayHref } from "@/lib/params";
 
 type Props = {
+  year: number;
   cells: {
     date: string | null;
     day: number | null;
@@ -65,9 +66,7 @@ function GameThumb({ game, compact = false }: { game: GameRelease; compact?: boo
   );
 }
 
-export function CalendarGrid({ cells, platforms }: Props) {
-  const q = platformsToParam(platforms);
-
+export function CalendarGrid({ cells, platforms, year }: Props) {
   return (
     <div className="w-full overflow-x-auto">
       <div className="min-w-[920px]">
@@ -100,7 +99,7 @@ export function CalendarGrid({ cells, platforms }: Props) {
             return (
               <Link
                 key={cell.date}
-                href={`/dia/${cell.date}?platforms=${encodeURIComponent(q)}`}
+                href={dayHref(cell.date, year, platforms)}
                 className={`day-cell group relative flex no-underline transition duration-200 ${hasSingleGame ? "aspect-square overflow-hidden p-0" : "min-h-[178px] flex-col p-3"} ${hasGames ? "day-cell-hot" : ""}`}
               >
                 {hasSingleGame && singleGame && (

@@ -1,65 +1,113 @@
 import { writeMonthToCache } from "@/lib/releases-store";
 import { fetchAllMonthReleases } from "@/lib/rawg";
 import { enrichMetacriticScores, enrichStoreLinks, syncGamesToDatabase } from "@/lib/sync-games";
-import { CALENDAR_YEAR } from "@/lib/types";
+import {
+  getDefaultYear,
+  isSupportedYear,
+  SUPPORTED_YEARS,
+} from "@/lib/types";
 
 export const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
+
+export type MonthRefresh = {
+  year: (typeof SUPPORTED_YEARS)[number];
+  month: number;
+};
 
 let running = false;
 let started = false;
 let tick = 0;
 let lastRunAt: string | null = null;
 let lastError: string | null = null;
-let lastRefreshedMonths: number[] = [];
+let lastRefreshedMonths: MonthRefresh[] = [];
 let timer: ReturnType<typeof setInterval> | null = null;
 
-function currentCalendarMonth(): number {
-  const now = new Date();
-  if (now.getFullYear() === CALENDAR_YEAR) return now.getMonth() + 1;
-  return 1;
+function currentCalendar(now: Date): {
+  year: MonthRefresh["year"];
+  month: number;
+} {
+  const calendarYear = now.getFullYear();
+  if (isSupportedYear(calendarYear)) {
+    return { year: calendarYear, month: now.getMonth() + 1 };
+  }
+  return { year: getDefaultYear(), month: 1 };
 }
 
-function monthsForTick(n: number, bootstrap: boolean): number[] {
-  const current = currentCalendarMonth();
-  const next = current === 12 ? 1 : current + 1;
+export function monthsForTick(
+  n: number,
+  bootstrap: boolean,
+  now = new Date(),
+): MonthRefresh[] {
+  const { year: currentYear, month: currentMonth } = currentCalendar(now);
+  const nextMonth = currentMonth === 12 ? 1 : currentMonth + 1;
+  const years = [
+    currentYear,
+    ...SUPPORTED_YEARS.filter((year) => year !== currentYear),
+  ];
+
   if (bootstrap) {
-    // Warm nearby months first, then the rest of the year
-    const rest = Array.from({ length: 12 }, (_, i) => i + 1).filter(
-      (m) => m !== current && m !== next,
-    );
-    return [current, next, ...rest];
+    return years.flatMap((year) => {
+      if (year !== currentYear) {
+        return Array.from({ length: 12 }, (_, index) => ({
+          year,
+          month: index + 1,
+        }));
+      }
+
+      const rest = Array.from({ length: 12 }, (_, index) => index + 1).filter(
+        (month) => month !== currentMonth && month !== nextMonth,
+      );
+      return [currentMonth, nextMonth, ...rest].map((month) => ({
+        year,
+        month,
+      }));
+    });
   }
-  const rotating = ((n - 1) % 12) + 1;
-  return Array.from(new Set([current, next, rotating]));
+
+  const rotatingMonth = ((n - 1) % 12) + 1;
+  return years.flatMap((year) => {
+    const priority = year === currentYear ? [currentMonth, nextMonth] : [1, 2];
+    return [...new Set([...priority, rotatingMonth])].map((month) => ({
+      year,
+      month,
+    }));
+  });
 }
 
 export async function refreshReleaseMonths(
-  months: number[],
+  months: MonthRefresh[],
   apiKey: string,
-): Promise<{ months: number[]; gameCounts: Record<number, number> }> {
-  const gameCounts: Record<number, number> = {};
-  const okMonths: number[] = [];
+): Promise<{ months: MonthRefresh[]; gameCounts: Record<string, number> }> {
+  const gameCounts: Record<string, number> = {};
+  const okMonths: MonthRefresh[] = [];
   for (let i = 0; i < months.length; i++) {
-    const month = months[i]!;
+    const target = months[i]!;
+    const { year, month } = target;
     try {
       const games = await fetchAllMonthReleases({
-        year: CALENDAR_YEAR,
+        year,
         month,
         apiKey,
       });
-      await writeMonthToCache(month, games);
+      await writeMonthToCache(year, month, games);
       try {
         const synced = await syncGamesToDatabase(games);
-        console.log(`[refresh-job] mês ${month}: ${synced} jogos no Postgres`);
+        console.log(
+          `[refresh-job] ${year}-${String(month).padStart(2, "0")}: ${synced} jogos no Postgres`,
+        );
       } catch (dbErr) {
         const message = dbErr instanceof Error ? dbErr.message : String(dbErr);
-        console.error(`[refresh-job] sync DB mês ${month} falhou: ${message}`);
+        console.error(
+          `[refresh-job] sync DB ${year}-${String(month).padStart(2, "0")} falhou: ${message}`,
+        );
       }
-      gameCounts[month] = games.length;
-      okMonths.push(month);
+      gameCounts[`${year}-${String(month).padStart(2, "0")}`] = games.length;
+      okMonths.push(target);
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);
-      console.error(`[refresh-job] mês ${month} falhou: ${message}`);
+      console.error(
+        `[refresh-job] ${year}-${String(month).padStart(2, "0")} falhou: ${message}`,
+      );
     }
     if (i < months.length - 1) {
       await new Promise((r) => setTimeout(r, 400));
@@ -93,8 +141,8 @@ export async function runRefreshJob(options?: {
   apiKey?: string;
 }): Promise<{
   ok: boolean;
-  months: number[];
-  gameCounts: Record<number, number>;
+  months: MonthRefresh[];
+  gameCounts: Record<string, number>;
   error?: string;
 }> {
   if (running) {
@@ -124,7 +172,7 @@ export async function runRefreshJob(options?: {
     lastError = null;
     lastRefreshedMonths = result.months;
     console.log(
-      `[refresh-job] ok months=${result.months.join(",")} counts=${JSON.stringify(result.gameCounts)}`,
+      `[refresh-job] ok months=${result.months.map(({ year, month }) => `${year}-${String(month).padStart(2, "0")}`).join(",")} counts=${JSON.stringify(result.gameCounts)}`,
     );
     return { ok: true, ...result };
   } catch (err) {

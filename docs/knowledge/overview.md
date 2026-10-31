@@ -2,11 +2,11 @@
 
 ## Produto
 
-**DropDay** é um calendário de lançamentos de jogos (foco em **2026**) para PC, PlayStation, Xbox, Switch e Switch 2.
+**DropDay** é um calendário de lançamentos de jogos para PC, PlayStation, Xbox, Switch e Switch 2. O calendário suporta **2026 e 2027**, com seleção de ano na página inicial.
 
 Usuários podem:
 
-- Filtrar por plataforma e navegar o mês
+- Selecionar o ano, filtrar por plataforma e navegar pelos meses
 - Abrir o dia (`/dia/[date]`) e o detalhe do jogo (`/jogo/[id]`)
 - Ver Metascore / User Score (estilo Metacritic)
 - Ver links de compra (RAWG + afiliados Amazon/Shopee quando configurados)

@@ -42,9 +42,9 @@ flowchart LR
 
 ### 1. Ingestão (background)
 
-- `src/jobs/refresh-releases.ts` — a cada 5 min (bootstrap do ano, depois rolling)
+- `src/jobs/refresh-releases.ts` — a cada 5 min (bootstrap dos anos suportados, depois rolling com prioridade para o ano/mês correntes)
 - Disparado por `src/instrumentation.ts` no runtime Node
-- `fetchAllMonthReleases` (`src/lib/rawg.ts`) → cache → `syncGamesToDatabase`
+- `fetchAllMonthReleases` (`src/lib/rawg.ts`) → cache isolado por ano → `syncGamesToDatabase`
 - Depois: `enrichMetacriticScores`, `enrichStoreLinks`
 
 ### 2. Persistência
@@ -65,6 +65,13 @@ Na página `/jogo/[id]`:
 - Calendário: `ReleaseCalendar` → `CalendarGrid` (células são `Link` para o dia — **não** aninhar `<a>` dentro)
 - Modal: `GameDetail` + `BuyLinks`
 - Página: `jogo/[id]/page.tsx` + `GamePageActions`
+
+## Regra de anos do calendário
+
+- `SUPPORTED_YEARS` em `src/lib/types.ts` centraliza os anos aceitos: 2026 e 2027.
+- O ano corrente é o padrão quando suportado; caso contrário, o padrão é 2026.
+- A página inicial e `GET /api/releases` aceitam `year`; a página de dia deriva o ano da data e rejeita datas fora dos anos suportados.
+- `.data/releases-cache.json` separa os meses por ano e converte o formato legado de 2026 durante a leitura.
 
 ## Regras críticas (não quebrar)
 

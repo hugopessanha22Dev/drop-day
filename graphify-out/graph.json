@@ -1139,7 +1139,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "front_end_package_devdependencies",
-      "community": 9,
+      "community": 8,
       "norm_label": "devdependencies"
     },
     {
@@ -1149,7 +1149,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_tailwindcss_postcss",
-      "community": 9,
+      "community": 8,
       "norm_label": "@tailwindcss/postcss"
     },
     {
@@ -1159,7 +1159,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_types_node",
-      "community": 9,
+      "community": 8,
       "norm_label": "@types/node"
     },
     {
@@ -1169,7 +1169,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_types_react",
-      "community": 9,
+      "community": 8,
       "norm_label": "@types/react"
     },
     {
@@ -1179,7 +1179,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_types_react_dom",
-      "community": 9,
+      "community": 8,
       "norm_label": "@types/react-dom"
     },
     {
@@ -1189,7 +1189,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_eslint",
-      "community": 9,
+      "community": 8,
       "norm_label": "eslint"
     },
     {
@@ -1199,7 +1199,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_eslint_config_next",
-      "community": 9,
+      "community": 8,
       "norm_label": "eslint-config-next"
     },
     {
@@ -1219,7 +1219,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_tailwindcss",
-      "community": 9,
+      "community": 8,
       "norm_label": "tailwindcss"
     },
     {
@@ -1229,7 +1229,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_tsx",
-      "community": 9,
+      "community": 8,
       "norm_label": "tsx"
     },
     {
@@ -1239,7 +1239,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_typescript",
-      "community": 9,
+      "community": 8,
       "norm_label": "typescript"
     },
     {
@@ -1249,7 +1249,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "front_end_package_devdependencies_vitest",
-      "community": 9,
+      "community": 8,
       "norm_label": "vitest"
     },
     {
@@ -1279,7 +1279,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_scripts_check_slugs",
-      "community": 3,
+      "community": 0,
       "norm_label": "check-slugs.mts"
     },
     {
@@ -1289,7 +1289,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_scripts_check_slugs_prisma",
-      "community": 3,
+      "community": 0,
       "norm_label": "prisma"
     },
     {
@@ -1339,7 +1339,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_scripts_seed_games_from_cache",
-      "community": 3,
+      "community": 0,
       "norm_label": "seed-games-from-cache.mts"
     },
     {
@@ -1349,7 +1349,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "front_end_scripts_seed_games_from_cache_loadenv",
-      "community": 3,
+      "community": 0,
       "norm_label": "loadenv()"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_scripts_seed_games_from_cache_main",
-      "community": 3,
+      "community": 0,
       "norm_label": "main()"
     },
     {
@@ -1453,33 +1453,43 @@
       "norm_label": "get()"
     },
     {
+      "label": "route.test.ts",
+      "file_type": "code",
+      "source_file": "front-end/src/app/api/releases/route.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_app_api_releases_route_test",
+      "community": 1,
+      "norm_label": "route.test.ts"
+    },
+    {
+      "label": "getMonthReleasesMock",
+      "file_type": "code",
+      "source_file": "front-end/src/app/api/releases/route.test.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "front_end_src_app_api_releases_route_test_getmonthreleasesmock",
+      "community": 1,
+      "norm_label": "getmonthreleasesmock"
+    },
+    {
       "label": "route.ts",
       "file_type": "code",
       "source_file": "front-end/src/app/api/releases/route.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_app_api_releases_route",
-      "community": 5,
+      "community": 1,
       "norm_label": "route.ts"
-    },
-    {
-      "label": "parsePlatforms()",
-      "file_type": "code",
-      "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "front_end_src_app_api_releases_route_parseplatforms",
-      "community": 5,
-      "norm_label": "parseplatforms()"
     },
     {
       "label": "GET()",
       "file_type": "code",
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L18",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "front_end_src_app_api_releases_route_get",
-      "community": 5,
+      "community": 1,
       "norm_label": "get()"
     },
     {
@@ -1536,7 +1546,7 @@
       "label": "Params",
       "file_type": "code",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L7",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "front_end_src_app_dia_date_page_params",
       "community": 1,
@@ -1546,7 +1556,7 @@
       "label": "SearchParams",
       "file_type": "code",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L8",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "front_end_src_app_dia_date_page_searchparams",
       "community": 1,
@@ -1556,7 +1566,7 @@
       "label": "DayPage()",
       "file_type": "code",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L10",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "front_end_src_app_dia_date_page_daypage",
       "community": 1,
@@ -1569,7 +1579,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page",
-      "community": 1,
+      "community": 0,
       "norm_label": "page.tsx"
     },
     {
@@ -1579,7 +1589,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_params",
-      "community": 1,
+      "community": 0,
       "norm_label": "params"
     },
     {
@@ -1589,7 +1599,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_torelease",
-      "community": 1,
+      "community": 0,
       "norm_label": "torelease()"
     },
     {
@@ -1599,7 +1609,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "front_end_src_app_jogo_id_page_gamepage",
-      "community": 1,
+      "community": 0,
       "norm_label": "gamepage()"
     },
     {
@@ -1736,7 +1746,7 @@
       "label": "parseMonth()",
       "file_type": "code",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "front_end_src_app_page_parsemonth",
       "community": 1,
@@ -1746,7 +1756,7 @@
       "label": "Home()",
       "file_type": "code",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L25",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_app_page_home",
       "community": 1,
@@ -1779,7 +1789,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks",
-      "community": 1,
+      "community": 0,
       "norm_label": "buylinks.tsx"
     },
     {
@@ -1789,7 +1799,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_props",
-      "community": 1,
+      "community": 0,
       "norm_label": "props"
     },
     {
@@ -1799,7 +1809,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_linkrow",
-      "community": 1,
+      "community": 0,
       "norm_label": "linkrow()"
     },
     {
@@ -1809,7 +1819,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "front_end_src_components_buylinks_buylinks",
-      "community": 1,
+      "community": 0,
       "norm_label": "buylinks()"
     },
     {
@@ -1836,7 +1846,7 @@
       "label": "WEEKDAYS",
       "file_type": "code",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "front_end_src_components_calendargrid_weekdays",
       "community": 1,
@@ -1846,7 +1856,7 @@
       "label": "PlatformDots()",
       "file_type": "code",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_components_calendargrid_platformdots",
       "community": 1,
@@ -1856,7 +1866,7 @@
       "label": "GameThumb()",
       "file_type": "code",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L38",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "front_end_src_components_calendargrid_gamethumb",
       "community": 1,
@@ -1866,7 +1876,7 @@
       "label": "CalendarGrid()",
       "file_type": "code",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L68",
+      "source_location": "L69",
       "_origin": "ast",
       "id": "front_end_src_components_calendargrid_calendargrid",
       "community": 1,
@@ -1909,7 +1919,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_gamedetail",
-      "community": 1,
+      "community": 56,
       "norm_label": "gamedetail.tsx"
     },
     {
@@ -1929,7 +1939,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "front_end_src_components_gamedetail_props",
-      "community": 1,
+      "community": 56,
       "norm_label": "props"
     },
     {
@@ -2173,6 +2183,26 @@
       "norm_label": "profileform()"
     },
     {
+      "label": "ReleaseCalendar.test.tsx",
+      "file_type": "code",
+      "source_file": "front-end/src/components/ReleaseCalendar.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_components_releasecalendar_test",
+      "community": 1,
+      "norm_label": "releasecalendar.test.tsx"
+    },
+    {
+      "label": "router",
+      "file_type": "code",
+      "source_file": "front-end/src/components/ReleaseCalendar.test.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "front_end_src_components_releasecalendar_test_router",
+      "community": 1,
+      "norm_label": "router"
+    },
+    {
       "label": "ReleaseCalendar.tsx",
       "file_type": "code",
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
@@ -2196,7 +2226,7 @@
       "label": "ReleaseCalendar()",
       "file_type": "code",
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_components_releasecalendar_releasecalendar",
       "community": 1,
@@ -2239,7 +2269,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_sitefooter",
-      "community": 1,
+      "community": 9,
       "norm_label": "sitefooter.tsx"
     },
     {
@@ -2266,11 +2296,51 @@
       "label": "SiteHeader()",
       "file_type": "code",
       "source_file": "front-end/src/components/SiteHeader.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "_origin": "ast",
       "id": "front_end_src_components_siteheader_siteheader",
       "community": 9,
       "norm_label": "siteheader()"
+    },
+    {
+      "label": "SiteHeaderYear.test.tsx",
+      "file_type": "code",
+      "source_file": "front-end/src/components/SiteHeaderYear.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_components_siteheaderyear_test",
+      "community": 3,
+      "norm_label": "siteheaderyear.test.tsx"
+    },
+    {
+      "label": "navigation",
+      "file_type": "code",
+      "source_file": "front-end/src/components/SiteHeaderYear.test.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "front_end_src_components_siteheaderyear_test_navigation",
+      "community": 3,
+      "norm_label": "navigation"
+    },
+    {
+      "label": "SiteHeaderYear.tsx",
+      "file_type": "code",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_components_siteheaderyear",
+      "community": 3,
+      "norm_label": "siteheaderyear.tsx"
+    },
+    {
+      "label": "SiteHeaderYear()",
+      "file_type": "code",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "front_end_src_components_siteheaderyear_siteheaderyear",
+      "community": 3,
+      "norm_label": "siteheaderyear()"
     },
     {
       "label": "WishlistPanel.tsx",
@@ -2279,7 +2349,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_components_wishlistpanel",
-      "community": 1,
+      "community": 56,
       "norm_label": "wishlistpanel.tsx"
     },
     {
@@ -2289,7 +2359,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "front_end_src_components_wishlistpanel_item",
-      "community": 1,
+      "community": 56,
       "norm_label": "item"
     },
     {
@@ -2299,7 +2369,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "front_end_src_components_wishlistpanel_props",
-      "community": 1,
+      "community": 56,
       "norm_label": "props"
     },
     {
@@ -2333,6 +2403,26 @@
       "norm_label": "register()"
     },
     {
+      "label": "refresh-releases.test.ts",
+      "file_type": "code",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_jobs_refresh_releases_test",
+      "community": 3,
+      "norm_label": "refresh-releases.test.ts"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "front_end_src_jobs_refresh_releases_test_dependencies",
+      "community": 3,
+      "norm_label": "dependencies"
+    },
+    {
       "label": "refresh-releases.ts",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
@@ -2343,30 +2433,40 @@
       "norm_label": "refresh-releases.ts"
     },
     {
+      "label": "MonthRefresh",
+      "file_type": "code",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "front_end_src_jobs_refresh_releases_monthrefresh",
+      "community": 3,
+      "norm_label": "monthrefresh"
+    },
+    {
       "label": "lastRefreshedMonths",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L13",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_lastrefreshedmonths",
       "community": 3,
       "norm_label": "lastrefreshedmonths"
     },
     {
-      "label": "currentCalendarMonth()",
+      "label": "currentCalendar()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L16",
+      "source_location": "L25",
       "_origin": "ast",
-      "id": "front_end_src_jobs_refresh_releases_currentcalendarmonth",
+      "id": "front_end_src_jobs_refresh_releases_currentcalendar",
       "community": 3,
-      "norm_label": "currentcalendarmonth()"
+      "norm_label": "currentcalendar()"
     },
     {
       "label": "monthsForTick()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L22",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_monthsfortick",
       "community": 3,
@@ -2376,7 +2476,7 @@
       "label": "refreshReleaseMonths()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L36",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "community": 3,
@@ -2386,7 +2486,7 @@
       "label": "runRefreshJob()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L91",
+      "source_location": "L139",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_runrefreshjob",
       "community": 3,
@@ -2396,7 +2496,7 @@
       "label": "getRefreshJobStatus()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L140",
+      "source_location": "L188",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_getrefreshjobstatus",
       "community": 3,
@@ -2406,7 +2506,7 @@
       "label": "startRefreshJob()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L152",
+      "source_location": "L200",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_startrefreshjob",
       "community": 3,
@@ -2416,7 +2516,7 @@
       "label": "stopRefreshJob()",
       "file_type": "code",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L180",
+      "source_location": "L228",
       "_origin": "ast",
       "id": "front_end_src_jobs_refresh_releases_stoprefreshjob",
       "community": 3,
@@ -2429,7 +2529,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates",
-      "community": 60,
+      "community": 0,
       "norm_label": "affiliates.ts"
     },
     {
@@ -2439,7 +2539,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_affiliateenv",
-      "community": 60,
+      "community": 0,
       "norm_label": "affiliateenv()"
     },
     {
@@ -2449,7 +2549,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_searchquery",
-      "community": 60,
+      "community": 0,
       "norm_label": "searchquery()"
     },
     {
@@ -2459,7 +2559,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_amazonaffiliatelink",
-      "community": 60,
+      "community": 0,
       "norm_label": "amazonaffiliatelink()"
     },
     {
@@ -2469,7 +2569,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_shopeeaffiliatelink",
-      "community": 60,
+      "community": 0,
       "norm_label": "shopeeaffiliatelink()"
     },
     {
@@ -2479,7 +2579,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_getaffiliatebuylinks",
-      "community": 60,
+      "community": 0,
       "norm_label": "getaffiliatebuylinks()"
     },
     {
@@ -2489,7 +2589,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "front_end_src_lib_affiliates_affiliatesconfigured",
-      "community": 60,
+      "community": 0,
       "norm_label": "affiliatesconfigured()"
     },
     {
@@ -2529,7 +2629,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api",
-      "community": 58,
+      "community": 1,
       "norm_label": "backend-api.ts"
     },
     {
@@ -2539,7 +2639,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_backendgame",
-      "community": 58,
+      "community": 1,
       "norm_label": "backendgame"
     },
     {
@@ -2549,7 +2649,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_backendpage",
-      "community": 58,
+      "community": 1,
       "norm_label": "backendpage"
     },
     {
@@ -2559,7 +2659,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_supportedplatforms",
-      "community": 58,
+      "community": 1,
       "norm_label": "supportedplatforms"
     },
     {
@@ -2569,7 +2669,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_toplatformkey",
-      "community": 58,
+      "community": 1,
       "norm_label": "toplatformkey()"
     },
     {
@@ -2579,7 +2679,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_togamerelease",
-      "community": 58,
+      "community": 1,
       "norm_label": "togamerelease()"
     },
     {
@@ -2589,7 +2689,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_monthdaterange",
-      "community": 58,
+      "community": 1,
       "norm_label": "monthdaterange()"
     },
     {
@@ -2599,7 +2699,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "front_end_src_lib_backend_api_getgamesfrombackend",
-      "community": 58,
+      "community": 1,
       "norm_label": "getgamesfrombackend()"
     },
     {
@@ -2659,7 +2759,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "front_end_src_lib_calendar_formatreleasedate",
-      "community": 1,
+      "community": 56,
       "norm_label": "formatreleasedate()"
     },
     {
@@ -2739,7 +2839,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "front_end_src_lib_metacritic_metacriticgameurl",
-      "community": 1,
+      "community": 0,
       "norm_label": "metacriticgameurl()"
     },
     {
@@ -2833,6 +2933,16 @@
       "norm_label": "userlabel()"
     },
     {
+      "label": "params.test.ts",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_lib_params_test",
+      "community": 1,
+      "norm_label": "params.test.ts"
+    },
+    {
       "label": "params.ts",
       "file_type": "code",
       "source_file": "front-end/src/lib/params.ts",
@@ -2843,10 +2953,20 @@
       "norm_label": "params.ts"
     },
     {
+      "label": "parseYearParam()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "front_end_src_lib_params_parseyearparam",
+      "community": 1,
+      "norm_label": "parseyearparam()"
+    },
+    {
       "label": "parsePlatformsParam()",
       "file_type": "code",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L7",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "front_end_src_lib_params_parseplatformsparam",
       "community": 1,
@@ -2856,17 +2976,47 @@
       "label": "platformsToParam()",
       "file_type": "code",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L18",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "front_end_src_lib_params_platformstoparam",
       "community": 1,
       "norm_label": "platformstoparam()"
     },
     {
+      "label": "defaultCalendarMonth()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "front_end_src_lib_params_defaultcalendarmonth",
+      "community": 1,
+      "norm_label": "defaultcalendarmonth()"
+    },
+    {
+      "label": "calendarHref()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "front_end_src_lib_params_calendarhref",
+      "community": 1,
+      "norm_label": "calendarhref()"
+    },
+    {
+      "label": "dayHref()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "front_end_src_lib_params_dayhref",
+      "community": 1,
+      "norm_label": "dayhref()"
+    },
+    {
       "label": "parseDayParam()",
       "file_type": "code",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L23",
+      "source_location": "L63",
       "_origin": "ast",
       "id": "front_end_src_lib_params_parsedayparam",
       "community": 1,
@@ -2876,7 +3026,7 @@
       "label": "weekdayLabel()",
       "file_type": "code",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L45",
+      "source_location": "L85",
       "_origin": "ast",
       "id": "front_end_src_lib_params_weekdaylabel",
       "community": 1,
@@ -3093,13 +3243,33 @@
       "norm_label": "fetchmonthreleases()"
     },
     {
+      "label": "releases-store.test.ts",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_src_lib_releases_store_test",
+      "community": 1,
+      "norm_label": "releases-store.test.ts"
+    },
+    {
+      "label": "fileSystem",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "front_end_src_lib_releases_store_test_filesystem",
+      "community": 1,
+      "norm_label": "filesystem"
+    },
+    {
       "label": "releases-store.ts",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store",
-      "community": 5,
+      "community": 1,
       "norm_label": "releases-store.ts"
     },
     {
@@ -3109,87 +3279,117 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_monthcacheentry",
-      "community": 5,
+      "community": 1,
       "norm_label": "monthcacheentry"
+    },
+    {
+      "label": "YearCacheEntry",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "front_end_src_lib_releases_store_yearcacheentry",
+      "community": 1,
+      "norm_label": "yearcacheentry"
     },
     {
       "label": "ReleasesCache",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L11",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_releasescache",
-      "community": 5,
+      "community": 1,
       "norm_label": "releasescache"
     },
     {
       "label": "DATA_DIR",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L17",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_data_dir",
-      "community": 5,
+      "community": 1,
       "norm_label": "data_dir"
     },
     {
       "label": "CACHE_FILE",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L18",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_cache_file",
-      "community": 5,
+      "community": 1,
       "norm_label": "cache_file"
     },
     {
       "label": "emptyCache()",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L20",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_emptycache",
-      "community": 5,
+      "community": 1,
       "norm_label": "emptycache()"
+    },
+    {
+      "label": "normalizeYearCache()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "front_end_src_lib_releases_store_normalizeyearcache",
+      "community": 1,
+      "norm_label": "normalizeyearcache()"
+    },
+    {
+      "label": "parseReleasesCache()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "front_end_src_lib_releases_store_parsereleasescache",
+      "community": 1,
+      "norm_label": "parsereleasescache()"
     },
     {
       "label": "readReleasesCache()",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L24",
+      "source_location": "L68",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_readreleasescache",
-      "community": 5,
+      "community": 1,
       "norm_label": "readreleasescache()"
     },
     {
       "label": "writeMonthToCache()",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L39",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_writemonthtocache",
-      "community": 5,
+      "community": 1,
       "norm_label": "writemonthtocache()"
     },
     {
       "label": "getCachedMonth()",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L53",
+      "source_location": "L97",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_getcachedmonth",
-      "community": 5,
+      "community": 1,
       "norm_label": "getcachedmonth()"
     },
     {
       "label": "filterGamesByPlatforms()",
       "file_type": "code",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L60",
+      "source_location": "L105",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_store_filtergamesbyplatforms",
-      "community": 5,
+      "community": 1,
       "norm_label": "filtergamesbyplatforms()"
     },
     {
@@ -3199,7 +3399,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_releases",
-      "community": 5,
+      "community": 1,
       "norm_label": "releases.ts"
     },
     {
@@ -3209,7 +3409,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_withmetacritic",
-      "community": 5,
+      "community": 1,
       "norm_label": "withmetacritic()"
     },
     {
@@ -3219,7 +3419,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "front_end_src_lib_releases_getmonthreleases",
-      "community": 5,
+      "community": 1,
       "norm_label": "getmonthreleases()"
     },
     {
@@ -3229,7 +3429,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_stores",
-      "community": 1,
+      "community": 0,
       "norm_label": "stores.ts"
     },
     {
@@ -3239,7 +3439,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_store_meta",
-      "community": 1,
+      "community": 0,
       "norm_label": "store_meta"
     },
     {
@@ -3249,7 +3449,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_rawgstorerow",
-      "community": 1,
+      "community": 0,
       "norm_label": "rawgstorerow"
     },
     {
@@ -3259,7 +3459,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_rawgstoresresponse",
-      "community": 1,
+      "community": 0,
       "norm_label": "rawgstoresresponse"
     },
     {
@@ -3269,7 +3469,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_normalizeurl",
-      "community": 1,
+      "community": 0,
       "norm_label": "normalizeurl()"
     },
     {
@@ -3279,7 +3479,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_parsestorelinks",
-      "community": 1,
+      "community": 0,
       "norm_label": "parsestorelinks()"
     },
     {
@@ -3289,7 +3489,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_fetchrawgstorelinks",
-      "community": 1,
+      "community": 0,
       "norm_label": "fetchrawgstorelinks()"
     },
     {
@@ -3299,7 +3499,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "front_end_src_lib_stores_fallbackstoresearches",
-      "community": 1,
+      "community": 0,
       "norm_label": "fallbackstoresearches()"
     },
     {
@@ -3309,7 +3509,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games",
-      "community": 1,
+      "community": 0,
       "norm_label": "sync-games.ts"
     },
     {
@@ -3319,7 +3519,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_syncgamestodatabase",
-      "community": 3,
+      "community": 0,
       "norm_label": "syncgamestodatabase()"
     },
     {
@@ -3329,7 +3529,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_enrichmetacriticscores",
-      "community": 3,
+      "community": 0,
       "norm_label": "enrichmetacriticscores()"
     },
     {
@@ -3339,7 +3539,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_ensuregamemetacriticscores",
-      "community": 1,
+      "community": 0,
       "norm_label": "ensuregamemetacriticscores()"
     },
     {
@@ -3349,7 +3549,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_ensuregamestorelinks",
-      "community": 1,
+      "community": 0,
       "norm_label": "ensuregamestorelinks()"
     },
     {
@@ -3359,7 +3559,7 @@
       "source_location": "L198",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_enrichstorelinks",
-      "community": 1,
+      "community": 3,
       "norm_label": "enrichstorelinks()"
     },
     {
@@ -3369,7 +3569,7 @@
       "source_location": "L224",
       "_origin": "ast",
       "id": "front_end_src_lib_sync_games_getgamesfromdatabase",
-      "community": 1,
+      "community": 0,
       "norm_label": "getgamesfromdatabase()"
     },
     {
@@ -3389,7 +3589,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "front_end_src_lib_types_platformkey",
-      "community": 1,
+      "community": 5,
       "norm_label": "platformkey"
     },
     {
@@ -3409,7 +3609,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "front_end_src_lib_types_storelink",
-      "community": 1,
+      "community": 0,
       "norm_label": "storelink"
     },
     {
@@ -3429,8 +3629,38 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "front_end_src_lib_types_all_platforms",
-      "community": 1,
+      "community": 0,
       "norm_label": "all_platforms"
+    },
+    {
+      "label": "SUPPORTED_YEARS",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "front_end_src_lib_types_supported_years",
+      "community": 1,
+      "norm_label": "supported_years"
+    },
+    {
+      "label": "isSupportedYear()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "front_end_src_lib_types_issupportedyear",
+      "community": 3,
+      "norm_label": "issupportedyear()"
+    },
+    {
+      "label": "getDefaultYear()",
+      "file_type": "code",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "front_end_src_lib_types_getdefaultyear",
+      "community": 3,
+      "norm_label": "getdefaultyear()"
     },
     {
       "label": "user-actions.ts",
@@ -3801,6 +4031,16 @@
       "id": "front_end_vercel_crons",
       "community": 59,
       "norm_label": "crons"
+    },
+    {
+      "label": "vitest.config.ts",
+      "file_type": "code",
+      "source_file": "front-end/vitest.config.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "front_end_vitest_config",
+      "community": 65,
+      "norm_label": "vitest.config.ts"
     },
     {
       "label": "package.json",
@@ -4821,6 +5061,316 @@
       "id": "github_agents_dropday_developer_agent_padroes_de_qualidade",
       "community": 40,
       "norm_label": "padroes de qualidade"
+    },
+    {
+      "label": "opsx-apply.prompt.md",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-apply.prompt.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_apply_prompt",
+      "community": 66,
+      "norm_label": "opsx-apply.prompt.md"
+    },
+    {
+      "label": "opsx-archive.prompt.md",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-archive.prompt.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_archive_prompt",
+      "community": 67,
+      "norm_label": "opsx-archive.prompt.md"
+    },
+    {
+      "label": "opsx-explore.prompt.md",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt",
+      "community": 61,
+      "norm_label": "opsx-explore.prompt.md"
+    },
+    {
+      "label": "The Stance",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_the_stance",
+      "community": 61,
+      "norm_label": "the stance"
+    },
+    {
+      "label": "Planning a Change",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_planning_a_change",
+      "community": 61,
+      "norm_label": "planning a change"
+    },
+    {
+      "label": "What You Might Do",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_what_you_might_do",
+      "community": 61,
+      "norm_label": "what you might do"
+    },
+    {
+      "label": "OpenSpec Awareness",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L118",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_openspec_awareness",
+      "community": 61,
+      "norm_label": "openspec awareness"
+    },
+    {
+      "label": "Check for context",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L122",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_check_for_context",
+      "community": 61,
+      "norm_label": "check for context"
+    },
+    {
+      "label": "When no change exists",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_when_no_change_exists",
+      "community": 61,
+      "norm_label": "when no change exists"
+    },
+    {
+      "label": "When a change exists",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L166",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_when_a_change_exists",
+      "community": 61,
+      "norm_label": "when a change exists"
+    },
+    {
+      "label": "What You Don't Have To Do",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L203",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_what_you_don_t_have_to_do",
+      "community": 61,
+      "norm_label": "what you don't have to do"
+    },
+    {
+      "label": "Ending Discovery",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L214",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_ending_discovery",
+      "community": 61,
+      "norm_label": "ending discovery"
+    },
+    {
+      "label": "Guardrails",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L227",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_explore_prompt_guardrails",
+      "community": 61,
+      "norm_label": "guardrails"
+    },
+    {
+      "label": "opsx-propose.prompt.md",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-propose.prompt.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_propose_prompt",
+      "community": 68,
+      "norm_label": "opsx-propose.prompt.md"
+    },
+    {
+      "label": "opsx-sync.prompt.md",
+      "file_type": "document",
+      "source_file": ".github/prompts/opsx-sync.prompt.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_prompts_opsx_sync_prompt",
+      "community": 69,
+      "norm_label": "opsx-sync.prompt.md"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_skills_openspec_apply_change_skill",
+      "community": 70,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_skills_openspec_archive_change_skill",
+      "community": 71,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill",
+      "community": 60,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "The Stance",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_the_stance",
+      "community": 60,
+      "norm_label": "the stance"
+    },
+    {
+      "label": "Planning a Change",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_planning_a_change",
+      "community": 60,
+      "norm_label": "planning a change"
+    },
+    {
+      "label": "What You Might Do",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_what_you_might_do",
+      "community": 60,
+      "norm_label": "what you might do"
+    },
+    {
+      "label": "OpenSpec Awareness",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L119",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_openspec_awareness",
+      "community": 60,
+      "norm_label": "openspec awareness"
+    },
+    {
+      "label": "Check for context",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L123",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_check_for_context",
+      "community": 60,
+      "norm_label": "check for context"
+    },
+    {
+      "label": "When no change exists",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L149",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_when_no_change_exists",
+      "community": 60,
+      "norm_label": "when no change exists"
+    },
+    {
+      "label": "When a change exists",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L165",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_when_a_change_exists",
+      "community": 60,
+      "norm_label": "when a change exists"
+    },
+    {
+      "label": "What You Don't Have To Do",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L202",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_what_you_don_t_have_to_do",
+      "community": 60,
+      "norm_label": "what you don't have to do"
+    },
+    {
+      "label": "Handling Different Entry Points",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L213",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_handling_different_entry_points",
+      "community": 60,
+      "norm_label": "handling different entry points"
+    },
+    {
+      "label": "Ending Discovery",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L317",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_ending_discovery",
+      "community": 60,
+      "norm_label": "ending discovery"
+    },
+    {
+      "label": "Guardrails",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L346",
+      "_origin": "ast",
+      "id": "github_skills_openspec_explore_skill_guardrails",
+      "community": 60,
+      "norm_label": "guardrails"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-propose/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_skills_openspec_propose_skill",
+      "community": 72,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".github/skills/openspec-sync-specs/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "github_skills_openspec_sync_specs_skill",
+      "community": 73,
+      "norm_label": "skill.md"
     },
     {
       "label": "AGENTS.md",
@@ -6531,6 +7081,506 @@
       "id": "docs_specs_roadmap_d\u00e9bito_t\u00e9cnico",
       "community": 20,
       "norm_label": "debito tecnico"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design",
+      "community": 63,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "community": 63,
+      "norm_label": "design"
+    },
+    {
+      "label": "Context",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_context",
+      "community": 63,
+      "norm_label": "context"
+    },
+    {
+      "label": "Goals / Non-Goals",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_goals_non_goals",
+      "community": 63,
+      "norm_label": "goals / non-goals"
+    },
+    {
+      "label": "Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_decisions",
+      "community": 63,
+      "norm_label": "decisions"
+    },
+    {
+      "label": "Risks / Trade-offs",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_risks_trade_offs",
+      "community": 63,
+      "norm_label": "risks / trade-offs"
+    },
+    {
+      "label": "Migration Plan",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_design_migration_plan",
+      "community": 63,
+      "norm_label": "migration plan"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal",
+      "community": 62,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "community": 62,
+      "norm_label": "proposal"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_why",
+      "community": 62,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_what_changes",
+      "community": 62,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_capabilities",
+      "community": 62,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_new_capabilities",
+      "community": 62,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_modified_capabilities",
+      "community": 62,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_proposal_impact",
+      "community": 62,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec",
+      "community": 58,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec Delta",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_spec_delta",
+      "community": 58,
+      "norm_label": "spec delta"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_purpose",
+      "community": 58,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "community": 58,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Anos suportados",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_anos_suportados",
+      "community": 58,
+      "norm_label": "requirement: anos suportados"
+    },
+    {
+      "label": "Scenario: Ano suportado na p\u00e1gina inicial",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_suportado_na_p\u00e1gina_inicial",
+      "community": 58,
+      "norm_label": "scenario: ano suportado na pagina inicial"
+    },
+    {
+      "label": "Scenario: Ano n\u00e3o suportado",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_n\u00e3o_suportado",
+      "community": 58,
+      "norm_label": "scenario: ano nao suportado"
+    },
+    {
+      "label": "Requirement: Ano padr\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_ano_padr\u00e3o",
+      "community": 58,
+      "norm_label": "requirement: ano padrao"
+    },
+    {
+      "label": "Scenario: Sem par\u00e2metro de ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_sem_par\u00e2metro_de_ano",
+      "community": 58,
+      "norm_label": "scenario: sem parametro de ano"
+    },
+    {
+      "label": "Requirement: Seletor de ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_seletor_de_ano",
+      "community": 58,
+      "norm_label": "requirement: seletor de ano"
+    },
+    {
+      "label": "Scenario: Troca de ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_troca_de_ano",
+      "community": 58,
+      "norm_label": "scenario: troca de ano"
+    },
+    {
+      "label": "Scenario: M\u00eas ao trocar de ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_ao_trocar_de_ano",
+      "community": 58,
+      "norm_label": "scenario: mes ao trocar de ano"
+    },
+    {
+      "label": "Requirement: Navega\u00e7\u00e3o preserva o ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_navega\u00e7\u00e3o_preserva_o_ano",
+      "community": 58,
+      "norm_label": "requirement: navegacao preserva o ano"
+    },
+    {
+      "label": "Scenario: M\u00eas anterior e pr\u00f3ximo",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_anterior_e_pr\u00f3ximo",
+      "community": 58,
+      "norm_label": "scenario: mes anterior e proximo"
+    },
+    {
+      "label": "Scenario: P\u00e1gina de dia",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_p\u00e1gina_de_dia",
+      "community": 58,
+      "norm_label": "scenario: pagina de dia"
+    },
+    {
+      "label": "Requirement: Datas v\u00e1lidas por ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_datas_v\u00e1lidas_por_ano",
+      "community": 58,
+      "norm_label": "requirement: datas validas por ano"
+    },
+    {
+      "label": "Scenario: Data de 2027",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_data_de_2027",
+      "community": 58,
+      "norm_label": "scenario: data de 2027"
+    },
+    {
+      "label": "Scenario: Data inv\u00e1lida ou fora dos anos suportados",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_data_inv\u00e1lida_ou_fora_dos_anos_suportados",
+      "community": 58,
+      "norm_label": "scenario: data invalida ou fora dos anos suportados"
+    },
+    {
+      "label": "Requirement: API de lan\u00e7amentos por ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_api_de_lan\u00e7amentos_por_ano",
+      "community": 58,
+      "norm_label": "requirement: api de lancamentos por ano"
+    },
+    {
+      "label": "Scenario: Consulta de 2027",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_consulta_de_2027",
+      "community": 58,
+      "norm_label": "scenario: consulta de 2027"
+    },
+    {
+      "label": "Scenario: Ano omitido",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L67",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_omitido",
+      "community": 58,
+      "norm_label": "scenario: ano omitido"
+    },
+    {
+      "label": "Requirement: Dados isolados por ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_dados_isolados_por_ano",
+      "community": 58,
+      "norm_label": "requirement: dados isolados por ano"
+    },
+    {
+      "label": "Scenario: Atualiza\u00e7\u00e3o de 2027",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_atualiza\u00e7\u00e3o_de_2027",
+      "community": 58,
+      "norm_label": "scenario: atualizacao de 2027"
+    },
+    {
+      "label": "Scenario: Cache existente de 2026",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_cache_existente_de_2026",
+      "community": 58,
+      "norm_label": "scenario: cache existente de 2026"
+    },
+    {
+      "label": "Requirement: Atualiza\u00e7\u00e3o peri\u00f3dica de 2027",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_atualiza\u00e7\u00e3o_peri\u00f3dica_de_2027",
+      "community": 58,
+      "norm_label": "requirement: atualizacao periodica de 2027"
+    },
+    {
+      "label": "Scenario: Carga inicial de 2027",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_carga_inicial_de_2027",
+      "community": 58,
+      "norm_label": "scenario: carga inicial de 2027"
+    },
+    {
+      "label": "Requirement: M\u00eas sem lan\u00e7amentos",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_m\u00eas_sem_lan\u00e7amentos",
+      "community": 58,
+      "norm_label": "requirement: mes sem lancamentos"
+    },
+    {
+      "label": "Scenario: M\u00eas de 2027 ainda vazio",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_de_2027_ainda_vazio",
+      "community": 58,
+      "norm_label": "scenario: mes de 2027 ainda vazio"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks",
+      "community": 64,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "community": 64,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "1. Anos suportados e par\u00e2metros",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_1_anos_suportados_e_par\u00e2metros",
+      "community": 64,
+      "norm_label": "1. anos suportados e parametros"
+    },
+    {
+      "label": "2. Dados por ano",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_2_dados_por_ano",
+      "community": 64,
+      "norm_label": "2. dados por ano"
+    },
+    {
+      "label": "3. Rotas e API",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_3_rotas_e_api",
+      "community": 64,
+      "norm_label": "3. rotas e api"
+    },
+    {
+      "label": "4. Interface",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_4_interface",
+      "community": 64,
+      "norm_label": "4. interface"
+    },
+    {
+      "label": "5. Integra\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_add_2027_calendar_year_selector_tasks_5_integra\u00e7\u00e3o",
+      "community": 64,
+      "norm_label": "5. integracao"
     },
     {
       "label": "{ GET, POST }",
@@ -8872,23 +9922,89 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "contains",
+      "relation": "imports_from",
+      "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L18",
+      "source_file": "front-end/src/app/api/releases/route.test.ts",
+      "source_location": "L10",
       "weight": 1.0,
-      "source": "front_end_src_app_api_releases_route",
+      "source": "front_end_src_app_api_releases_route_test",
+      "target": "front_end_src_app_api_releases_route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.test.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route_test",
       "target": "front_end_src_app_api_releases_route_get",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route_test",
+      "target": "front_end_src_app_api_releases_route_test_getmonthreleasesmock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "front_end_src_app_api_releases_route",
-      "target": "front_end_src_app_api_releases_route_parseplatforms",
+      "target": "front_end_src_app_api_releases_route_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route",
+      "target": "front_end_src_lib_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route",
+      "target": "front_end_src_lib_params_parseplatformsparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route",
+      "target": "front_end_src_lib_params_parseyearparam",
       "confidence_score": 1.0
     },
     {
@@ -8918,7 +10034,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L3",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "front_end_src_app_api_releases_route",
       "target": "front_end_src_lib_types",
@@ -8929,33 +10045,55 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L3",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "front_end_src_app_api_releases_route",
-      "target": "front_end_src_lib_types_all_platforms",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "front_end_src_app_api_releases_route",
-      "target": "front_end_src_lib_types_platformkey",
+      "target": "front_end_src_lib_types_supported_years",
       "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L33",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "front_end_src_app_api_releases_route_get",
-      "target": "front_end_src_app_api_releases_route_parseplatforms",
-      "confidence_score": 1.0
+      "target": "front_end_src_lib_params_defaultcalendarmonth"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route_get",
+      "target": "front_end_src_lib_params_parseplatformsparam"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route_get",
+      "target": "front_end_src_lib_params_parseyearparam"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/api/releases/route.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "front_end_src_app_api_releases_route_get",
+      "target": "front_end_src_lib_releases_getmonthreleases"
     },
     {
       "relation": "references",
@@ -8963,21 +10101,10 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L13",
-      "weight": 1.0,
-      "source": "front_end_src_app_api_releases_route_parseplatforms",
-      "target": "front_end_src_lib_types_all_platforms"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "front-end/src/app/api/releases/route.ts",
-      "source_location": "L49",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "front_end_src_app_api_releases_route_get",
-      "target": "front_end_src_lib_releases_getmonthreleases"
+      "target": "front_end_src_lib_types_supported_years"
     },
     {
       "relation": "contains",
@@ -9079,7 +10206,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L10",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_app_dia_date_page_daypage",
@@ -9089,7 +10216,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L7",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_app_dia_date_page_params",
@@ -9099,7 +10226,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L8",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_app_dia_date_page_searchparams",
@@ -9146,6 +10273,17 @@
       "source_location": "L4",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
+      "target": "front_end_src_lib_params_calendarhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/dia/[date]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_lib_params_parsedayparam",
       "confidence_score": 1.0
     },
@@ -9158,17 +10296,6 @@
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_lib_params_parseplatformsparam",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "front_end_src_app_dia_date_page",
-      "target": "front_end_src_lib_params_platformstoparam",
       "confidence_score": 1.0
     },
     {
@@ -9198,7 +10325,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L5",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_lib_types",
@@ -9209,7 +10336,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L5",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page",
       "target": "front_end_src_lib_types_gamerelease",
@@ -9221,21 +10348,10 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L19",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page_daypage",
-      "target": "front_end_src_lib_params_parsedayparam"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L22",
-      "weight": 1.0,
-      "source": "front_end_src_app_dia_date_page_daypage",
-      "target": "front_end_src_lib_params_parseplatformsparam"
+      "target": "front_end_src_lib_params_calendarhref"
     },
     {
       "relation": "calls",
@@ -9246,7 +10362,7 @@
       "source_location": "L23",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page_daypage",
-      "target": "front_end_src_lib_params_platformstoparam"
+      "target": "front_end_src_lib_params_parsedayparam"
     },
     {
       "relation": "calls",
@@ -9254,7 +10370,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/app/dia/[date]/page.tsx",
-      "source_location": "L34",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "front_end_src_app_dia_date_page_daypage",
+      "target": "front_end_src_lib_params_parseplatformsparam"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/dia/[date]/page.tsx",
+      "source_location": "L38",
       "weight": 1.0,
       "source": "front_end_src_app_dia_date_page_daypage",
       "target": "front_end_src_lib_releases_getmonthreleases"
@@ -9802,7 +10929,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L25",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "front_end_src_app_page",
       "target": "front_end_src_app_page_home",
@@ -9812,7 +10939,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "front_end_src_app_page",
       "target": "front_end_src_app_page_parsemonth",
@@ -9891,7 +11018,29 @@
       "source_location": "L4",
       "weight": 1.0,
       "source": "front_end_src_app_page",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_app_page",
       "target": "front_end_src_lib_params_parseplatformsparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_app_page",
+      "target": "front_end_src_lib_params_parseyearparam",
       "confidence_score": 1.0
     },
     {
@@ -9921,7 +11070,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L5",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "front_end_src_app_page",
       "target": "front_end_src_lib_types",
@@ -9932,7 +11081,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L5",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "front_end_src_app_page",
       "target": "front_end_src_lib_types_gamerelease",
@@ -9943,7 +11092,18 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/app/page.tsx",
-      "source_location": "L5",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "front_end_src_app_page",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "front_end_src_app_page",
       "target": "front_end_src_lib_types_platformkey",
@@ -9958,6 +11118,17 @@
       "weight": 1.0,
       "source": "front_end_src_app_page_home",
       "target": "front_end_src_app_page_parsemonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "front_end_src_app_page_parsemonth",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
       "confidence_score": 1.0
     },
     {
@@ -9988,10 +11159,32 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "front_end_src_app_page_home",
+      "target": "front_end_src_lib_params_parseyearparam"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/page.tsx",
       "source_location": "L53",
       "weight": 1.0,
       "source": "front_end_src_app_page_home",
       "target": "front_end_src_lib_releases_getmonthreleases"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/app/page.tsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "front_end_src_app_page_home",
+      "target": "front_end_src_lib_types_getdefaultyear"
     },
     {
       "relation": "contains",
@@ -10202,7 +11395,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L68",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid",
       "target": "front_end_src_components_calendargrid_calendargrid",
@@ -10212,7 +11405,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L38",
+      "source_location": "L39",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid",
       "target": "front_end_src_components_calendargrid_gamethumb",
@@ -10222,7 +11415,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid",
       "target": "front_end_src_components_calendargrid_platformdots",
@@ -10242,7 +11435,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid",
       "target": "front_end_src_components_calendargrid_weekdays",
@@ -10311,7 +11504,7 @@
       "source_location": "L8",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid",
-      "target": "front_end_src_lib_params_platformstoparam",
+      "target": "front_end_src_lib_params_dayhref",
       "confidence_score": 1.0
     },
     {
@@ -10375,7 +11568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L142",
+      "source_location": "L141",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid_calendargrid",
       "target": "front_end_src_lib_calendar_isgamereleased"
@@ -10386,10 +11579,10 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/CalendarGrid.tsx",
-      "source_location": "L69",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "front_end_src_components_calendargrid_calendargrid",
-      "target": "front_end_src_lib_params_platformstoparam"
+      "target": "front_end_src_lib_params_dayhref"
     },
     {
       "relation": "imports",
@@ -11469,6 +12662,38 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/ReleaseCalendar.test.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar_test",
+      "target": "front_end_src_components_releasecalendar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/ReleaseCalendar.test.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar_test",
+      "target": "front_end_src_components_releasecalendar_releasecalendar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/ReleaseCalendar.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar_test",
+      "target": "front_end_src_components_releasecalendar_test_router",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
@@ -11482,7 +12707,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar",
       "target": "front_end_src_components_releasecalendar_releasecalendar",
@@ -11551,7 +12776,18 @@
       "source_location": "L6",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar",
-      "target": "front_end_src_lib_params_platformstoparam",
+      "target": "front_end_src_lib_params_calendarhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/ReleaseCalendar.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
       "confidence_score": 1.0
     },
     {
@@ -11588,12 +12824,23 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/ReleaseCalendar.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar",
+      "target": "front_end_src_lib_types_supported_years",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L46",
+      "source_location": "L48",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar_releasecalendar",
       "target": "front_end_src_lib_calendar_buildmonthgrid"
@@ -11604,7 +12851,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar_releasecalendar",
       "target": "front_end_src_lib_calendar_groupgamesbydate"
@@ -11615,7 +12862,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L84",
+      "source_location": "L107",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar_releasecalendar",
       "target": "front_end_src_lib_calendar_monthlabel"
@@ -11626,10 +12873,21 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/components/ReleaseCalendar.tsx",
-      "source_location": "L37",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "front_end_src_components_releasecalendar_releasecalendar",
-      "target": "front_end_src_lib_params_platformstoparam"
+      "target": "front_end_src_lib_params_calendarhref"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/components/ReleaseCalendar.tsx",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "front_end_src_components_releasecalendar_releasecalendar",
+      "target": "front_end_src_lib_params_defaultcalendarmonth"
     },
     {
       "relation": "contains",
@@ -11753,10 +13011,32 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/components/SiteHeader.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "front_end_src_components_siteheader",
       "target": "front_end_src_components_siteheader_siteheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeader.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheader",
+      "target": "front_end_src_components_siteheaderyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeader.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheader",
+      "target": "front_end_src_components_siteheaderyear_siteheaderyear",
       "confidence_score": 1.0
     },
     {
@@ -11785,12 +13065,98 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "front-end/src/components/SiteHeader.tsx",
+      "source_file": "front-end/src/components/SiteHeaderYear.test.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear_test",
+      "target": "front_end_src_components_siteheaderyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.test.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear_test",
+      "target": "front_end_src_components_siteheaderyear_siteheaderyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear_test",
+      "target": "front_end_src_components_siteheaderyear_test_navigation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear",
+      "target": "front_end_src_components_siteheaderyear_siteheaderyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "front_end_src_components_siteheader",
+      "source": "front_end_src_components_siteheaderyear",
       "target": "front_end_src_lib_types",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear_siteheaderyear",
+      "target": "front_end_src_lib_types_getdefaultyear"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/components/SiteHeaderYear.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "front_end_src_components_siteheaderyear_siteheaderyear",
+      "target": "front_end_src_lib_types_issupportedyear"
     },
     {
       "relation": "contains",
@@ -11933,20 +13299,63 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_test",
+      "target": "front_end_src_jobs_refresh_releases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_test",
+      "target": "front_end_src_jobs_refresh_releases_monthsfortick",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_test",
+      "target": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L16",
+      "source_file": "front-end/src/jobs/refresh-releases.test.ts",
+      "source_location": "L3",
       "weight": 1.0,
-      "source": "front_end_src_jobs_refresh_releases",
-      "target": "front_end_src_jobs_refresh_releases_currentcalendarmonth",
+      "source": "front_end_src_jobs_refresh_releases_test",
+      "target": "front_end_src_jobs_refresh_releases_test_dependencies",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L140",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases",
+      "target": "front_end_src_jobs_refresh_releases_currentcalendar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L188",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_getrefreshjobstatus",
@@ -11956,7 +13365,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L13",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_lastrefreshedmonths",
@@ -11966,10 +13375,10 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L22",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
-      "target": "front_end_src_jobs_refresh_releases_monthsfortick",
+      "target": "front_end_src_jobs_refresh_releases_monthrefresh",
       "confidence_score": 1.0
     },
     {
@@ -11979,6 +13388,16 @@
       "source_location": "L36",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
+      "target": "front_end_src_jobs_refresh_releases_monthsfortick",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "confidence_score": 1.0
     },
@@ -11986,7 +13405,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L91",
+      "source_location": "L139",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_runrefreshjob",
@@ -11996,7 +13415,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L152",
+      "source_location": "L200",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_startrefreshjob",
@@ -12006,7 +13425,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L180",
+      "source_location": "L228",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases",
       "target": "front_end_src_jobs_refresh_releases_stoprefreshjob",
@@ -12112,14 +13531,36 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "calls",
-      "context": "call",
+      "relation": "imports",
+      "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L23",
+      "source_location": "L4",
       "weight": 1.0,
-      "source": "front_end_src_jobs_refresh_releases_monthsfortick",
-      "target": "front_end_src_jobs_refresh_releases_currentcalendarmonth",
+      "source": "front_end_src_jobs_refresh_releases",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases",
+      "target": "front_end_src_lib_types_supported_years",
       "confidence_score": 1.0
     },
     {
@@ -12127,7 +13568,40 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L118",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_currentcalendar",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_currentcalendar",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "front_end_src_jobs_refresh_releases_monthsfortick",
+      "target": "front_end_src_jobs_refresh_releases_currentcalendar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/jobs/refresh-releases.ts",
+      "source_location": "L166",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_runrefreshjob",
       "target": "front_end_src_jobs_refresh_releases_monthsfortick",
@@ -12139,7 +13613,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L45",
+      "source_location": "L87",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "target": "front_end_src_lib_rawg_fetchallmonthreleases"
@@ -12150,7 +13624,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L50",
+      "source_location": "L92",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "target": "front_end_src_lib_releases_store_writemonthtocache"
@@ -12161,7 +13635,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L73",
+      "source_location": "L121",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "target": "front_end_src_lib_sync_games_enrichmetacriticscores"
@@ -12172,7 +13646,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L81",
+      "source_location": "L129",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "target": "front_end_src_lib_sync_games_enrichstorelinks"
@@ -12183,7 +13657,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L52",
+      "source_location": "L94",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
       "target": "front_end_src_lib_sync_games_syncgamestodatabase"
@@ -12193,7 +13667,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L121",
+      "source_location": "L169",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_runrefreshjob",
       "target": "front_end_src_jobs_refresh_releases_refreshreleasemonths",
@@ -12204,7 +13678,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L168",
+      "source_location": "L216",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_startrefreshjob",
       "target": "front_end_src_jobs_refresh_releases_runrefreshjob",
@@ -12215,7 +13689,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/jobs/refresh-releases.ts",
-      "source_location": "L153",
+      "source_location": "L201",
       "weight": 1.0,
       "source": "front_end_src_jobs_refresh_releases_startrefreshjob",
       "target": "front_end_src_jobs_refresh_releases_getrefreshjobstatus",
@@ -12946,10 +14420,128 @@
       "target": "front_end_src_lib_metacritic_fetchmetacriticscores"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params_calendarhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params_dayhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params_parsedayparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_params_parseyearparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_test",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L23",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_params_calendarhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_params_dayhref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_params_defaultcalendarmonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "front_end_src_lib_params",
       "target": "front_end_src_lib_params_parsedayparam",
@@ -12959,7 +14551,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L7",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "front_end_src_lib_params",
       "target": "front_end_src_lib_params_parseplatformsparam",
@@ -12969,7 +14561,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L18",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_params_parseyearparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "front_end_src_lib_params",
       "target": "front_end_src_lib_params_platformstoparam",
@@ -12979,7 +14581,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L45",
+      "source_location": "L85",
       "weight": 1.0,
       "source": "front_end_src_lib_params",
       "target": "front_end_src_lib_params_weekdaylabel",
@@ -13015,8 +14617,52 @@
       "source_location": "L1",
       "weight": 1.0,
       "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params",
       "target": "front_end_src_lib_types_platformkey",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_parseyearparam",
+      "target": "front_end_src_lib_types_getdefaultyear"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_parseyearparam",
+      "target": "front_end_src_lib_types_issupportedyear"
     },
     {
       "relation": "references",
@@ -13024,10 +14670,43 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "front-end/src/lib/params.ts",
-      "source_location": "L13",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "front_end_src_lib_params_parseplatformsparam",
       "target": "front_end_src_lib_types_all_platforms"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_calendarhref",
+      "target": "front_end_src_lib_params_platformstoparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_dayhref",
+      "target": "front_end_src_lib_params_platformstoparam",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/lib/params.ts",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "front_end_src_lib_params_parsedayparam",
+      "target": "front_end_src_lib_types_issupportedyear"
     },
     {
       "relation": "contains",
@@ -13466,6 +15145,49 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_test",
+      "target": "front_end_src_lib_releases_store",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_test",
+      "target": "front_end_src_lib_releases_store_readreleasescache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_test",
+      "target": "front_end_src_lib_releases_store_test_filesystem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.test.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_test",
+      "target": "front_end_src_lib_releases_store_writemonthtocache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases.ts",
       "source_location": "L1",
       "weight": 1.0,
@@ -13477,7 +15199,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L18",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_cache_file",
@@ -13487,7 +15209,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_data_dir",
@@ -13497,7 +15219,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L20",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_emptycache",
@@ -13507,7 +15229,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L60",
+      "source_location": "L105",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_filtergamesbyplatforms",
@@ -13517,7 +15239,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L53",
+      "source_location": "L97",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_getcachedmonth",
@@ -13537,7 +15259,27 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L24",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store",
+      "target": "front_end_src_lib_releases_store_normalizeyearcache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store",
+      "target": "front_end_src_lib_releases_store_parsereleasescache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L68",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_readreleasescache",
@@ -13547,7 +15289,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L11",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_releasescache",
@@ -13557,10 +15299,20 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L39",
+      "source_location": "L77",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
       "target": "front_end_src_lib_releases_store_writemonthtocache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store",
+      "target": "front_end_src_lib_releases_store_yearcacheentry",
       "confidence_score": 1.0
     },
     {
@@ -13590,6 +15342,17 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
       "source_location": "L3",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store",
@@ -13601,10 +15364,54 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L28",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_parsereleasescache",
+      "target": "front_end_src_lib_releases_store_emptycache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L73",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store_readreleasescache",
       "target": "front_end_src_lib_releases_store_emptycache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_parsereleasescache",
+      "target": "front_end_src_lib_releases_store_normalizeyearcache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_parsereleasescache",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_readreleasescache",
+      "target": "front_end_src_lib_releases_store_parsereleasescache",
       "confidence_score": 1.0
     },
     {
@@ -13634,7 +15441,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/releases-store.ts",
-      "source_location": "L43",
+      "source_location": "L86",
       "weight": 1.0,
       "source": "front_end_src_lib_releases_store_writemonthtocache",
       "target": "front_end_src_lib_releases_store_readreleasescache",
@@ -13661,6 +15468,17 @@
       "weight": 1.0,
       "source": "front_end_src_lib_releases_getmonthreleases",
       "target": "front_end_src_lib_releases_store_writemonthtocache"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/lib/releases-store.ts",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "front_end_src_lib_releases_store_writemonthtocache",
+      "target": "front_end_src_lib_types_issupportedyear"
     },
     {
       "relation": "imports",
@@ -14167,6 +15985,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "front_end_src_lib_types",
+      "target": "front_end_src_lib_types_getdefaultyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "front_end_src_lib_types",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/types.ts",
       "source_location": "L27",
       "weight": 1.0,
       "source": "front_end_src_lib_types",
@@ -14191,6 +16029,16 @@
       "weight": 1.0,
       "source": "front_end_src_lib_types",
       "target": "front_end_src_lib_types_storelink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "front_end_src_lib_types",
+      "target": "front_end_src_lib_types_supported_years",
       "confidence_score": 1.0
     },
     {
@@ -14247,6 +16095,28 @@
       "weight": 1.0,
       "source": "front_end_src_lib_user_actions_ensuregameindatabase",
       "target": "front_end_src_lib_types_all_platforms"
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "front_end_src_lib_types_issupportedyear",
+      "target": "front_end_src_lib_types_supported_years"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "front-end/src/lib/types.ts",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "front_end_src_lib_types_getdefaultyear",
+      "target": "front_end_src_lib_types_issupportedyear",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -15545,6 +17415,216 @@
       "weight": 1.0,
       "source": "github_agents_dropday_developer_agent_dropday_developer",
       "target": "github_agents_dropday_developer_agent_padroes_de_qualidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_ending_discovery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L227",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_openspec_awareness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_planning_a_change",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_the_stance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L203",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_what_you_don_t_have_to_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt",
+      "target": "github_prompts_opsx_explore_prompt_what_you_might_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt_openspec_awareness",
+      "target": "github_prompts_opsx_explore_prompt_check_for_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L166",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt_openspec_awareness",
+      "target": "github_prompts_opsx_explore_prompt_when_a_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/prompts/opsx-explore.prompt.md",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "github_prompts_opsx_explore_prompt_openspec_awareness",
+      "target": "github_prompts_opsx_explore_prompt_when_no_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_ending_discovery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L346",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_handling_different_entry_points",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_openspec_awareness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_planning_a_change",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_the_stance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_what_you_don_t_have_to_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill",
+      "target": "github_skills_openspec_explore_skill_what_you_might_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill_openspec_awareness",
+      "target": "github_skills_openspec_explore_skill_check_for_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill_openspec_awareness",
+      "target": "github_skills_openspec_explore_skill_when_a_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/skills/openspec-explore/SKILL.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "github_skills_openspec_explore_skill_openspec_awareness",
+      "target": "github_skills_openspec_explore_skill_when_no_change_exists",
       "confidence_score": 1.0
     },
     {
@@ -17186,8 +19266,468 @@
       "source": "docs_specs_roadmap_roadmap",
       "target": "docs_specs_roadmap_m\u00e9dio_prazo",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_goals_non_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_migration_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/design.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_design_design",
+      "target": "openspec_changes_add_2027_calendar_year_selector_design_risks_trade_offs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_proposal",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_capabilities",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/proposal.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_proposal_capabilities",
+      "target": "openspec_changes_add_2027_calendar_year_selector_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_spec_delta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_spec_delta",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_spec_delta",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_ano_padr\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_anos_suportados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_api_de_lan\u00e7amentos_por_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_atualiza\u00e7\u00e3o_peri\u00f3dica_de_2027",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_dados_isolados_por_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_datas_v\u00e1lidas_por_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_m\u00eas_sem_lan\u00e7amentos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_navega\u00e7\u00e3o_preserva_o_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_added_requirements",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_seletor_de_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_anos_suportados",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_n\u00e3o_suportado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_anos_suportados",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_suportado_na_p\u00e1gina_inicial",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_ano_padr\u00e3o",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_sem_par\u00e2metro_de_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_seletor_de_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_ao_trocar_de_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_seletor_de_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_troca_de_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_navega\u00e7\u00e3o_preserva_o_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_anterior_e_pr\u00f3ximo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_navega\u00e7\u00e3o_preserva_o_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_p\u00e1gina_de_dia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_datas_v\u00e1lidas_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_data_de_2027",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_datas_v\u00e1lidas_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_data_inv\u00e1lida_ou_fora_dos_anos_suportados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_api_de_lan\u00e7amentos_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_ano_omitido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_api_de_lan\u00e7amentos_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_consulta_de_2027",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_dados_isolados_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_atualiza\u00e7\u00e3o_de_2027",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_dados_isolados_por_ano",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_cache_existente_de_2026",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_atualiza\u00e7\u00e3o_peri\u00f3dica_de_2027",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_carga_inicial_de_2027",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_requirement_m\u00eas_sem_lan\u00e7amentos",
+      "target": "openspec_changes_add_2027_calendar_year_selector_specs_release_calendar_years_spec_scenario_m\u00eas_de_2027_ainda_vazio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_1_anos_suportados_e_par\u00e2metros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_2_dados_por_ano",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_3_rotas_e_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_4_interface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/add-2027-calendar-year-selector/tasks.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_add_2027_calendar_year_selector_tasks_tasks",
+      "target": "openspec_changes_add_2027_calendar_year_selector_tasks_5_integra\u00e7\u00e3o",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "38a79347a024642abea7bd7753f6038701c544a2"
+  "built_at_commit": "e2ef702e8f0d3ac205da45ae5025823a89d1c762"
 }

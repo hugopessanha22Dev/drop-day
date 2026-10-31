@@ -49,7 +49,7 @@ export async function getMonthReleases(options: {
 
   if (preferCache) {
     const cache = await readReleasesCache();
-    const entry = getCachedMonth(cache, month);
+    const entry = getCachedMonth(cache, year, month);
     if (entry) {
       return {
         games: withMetacritic(filterGamesByPlatforms(entry.games, platforms)),
@@ -60,7 +60,7 @@ export async function getMonthReleases(options: {
   }
 
   const games = await fetchAllMonthReleases({ year, month, apiKey });
-  const cache = await writeMonthToCache(month, games);
+  const cache = await writeMonthToCache(year, month, games);
   try {
     const { syncGamesToDatabase } = await import("./sync-games");
     await syncGamesToDatabase(games);
@@ -70,6 +70,6 @@ export async function getMonthReleases(options: {
   return {
     games: withMetacritic(filterGamesByPlatforms(games, platforms)),
     fromCache: false,
-    updatedAt: cache.months[String(month)]?.updatedAt ?? null,
+    updatedAt: cache.years[year]?.months[String(month)]?.updatedAt ?? null,
   };
 }

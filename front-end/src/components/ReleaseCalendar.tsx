@@ -3,9 +3,9 @@
 import { PlatformFilters } from "@/components/PlatformFilters";
 import { CalendarGrid } from "@/components/CalendarGrid";
 import { buildMonthGrid, groupGamesByDate, monthLabel } from "@/lib/calendar";
-import { platformsToParam } from "@/lib/params";
+import { calendarHref, defaultCalendarMonth } from "@/lib/params";
 import {
-  CALENDAR_YEAR,
+  SUPPORTED_YEARS,
   type GameRelease,
   type PlatformKey,
 } from "@/lib/types";
@@ -13,6 +13,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useTransition } from "react";
 
 type Props = {
+  year: number;
   month: number;
   platforms: PlatformKey[];
   games: GameRelease[];
@@ -21,6 +22,7 @@ type Props = {
 };
 
 export function ReleaseCalendar({
+  year,
   month,
   platforms,
   games,
@@ -31,20 +33,20 @@ export function ReleaseCalendar({
   const [isPending, startTransition] = useTransition();
 
   const navigate = useCallback(
-    (nextMonth: number, nextPlatforms: PlatformKey[]) => {
-      const params = new URLSearchParams({
-        month: String(nextMonth),
-        platforms: platformsToParam(nextPlatforms),
-      });
+    (
+      nextMonth: number,
+      nextPlatforms: PlatformKey[],
+      nextYear: number = year,
+    ) => {
       startTransition(() => {
-        router.push(`/?${params.toString()}`);
+        router.push(calendarHref(nextYear, nextMonth, nextPlatforms));
       });
     },
-    [router],
+    [router, year],
   );
 
   const cells = buildMonthGrid(
-    CALENDAR_YEAR,
+    year,
     month,
     groupGamesByDate(games),
   );
@@ -57,7 +59,7 @@ export function ReleaseCalendar({
       <section className="hero-block mb-8 animate-rise">
         <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-[color-mix(in_oklab,var(--accent)_35%,transparent)] bg-[color-mix(in_oklab,var(--accent)_10%,transparent)] px-3 py-1 text-[11px] font-semibold tracking-[0.18em] text-[var(--accent)] uppercase">
           <span className="live-dot" aria-hidden />
-          Season {CALENDAR_YEAR}
+          Season {year}
         </p>
         <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[0.95] font-bold tracking-tight text-[var(--ink)] sm:text-6xl">
           DropDay
@@ -70,28 +72,50 @@ export function ReleaseCalendar({
 
       <div className="hud-panel mb-6 p-4 sm:p-5 animate-rise-delay">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              disabled={!canPrev || isPending}
-              onClick={() => navigate(month - 1, platforms)}
-              className="hud-btn"
-              aria-label="Mês anterior"
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            <label className="sr-only" htmlFor="calendar-year">
+              Ano
+            </label>
+            <select
+              id="calendar-year"
+              value={year}
+              disabled={isPending}
+              onChange={(event) => {
+                const nextYear = Number(event.target.value);
+                const nextMonth = defaultCalendarMonth(nextYear);
+                navigate(nextMonth, platforms, nextYear);
+              }}
+              className="hud-btn bg-[var(--surface-solid)]"
             >
-              ←
-            </button>
-            <h2 className="min-w-[11rem] text-center font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--ink)]">
-              {monthLabel(CALENDAR_YEAR, month)}
-            </h2>
-            <button
-              type="button"
-              disabled={!canNext || isPending}
-              onClick={() => navigate(month + 1, platforms)}
-              className="hud-btn"
-              aria-label="Próximo mês"
-            >
-              →
-            </button>
+              {SUPPORTED_YEARS.map((supportedYear) => (
+                <option key={supportedYear} value={supportedYear}>
+                  {supportedYear}
+                </option>
+              ))}
+            </select>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                disabled={!canPrev || isPending}
+                onClick={() => navigate(month - 1, platforms)}
+                className="hud-btn"
+                aria-label="Mês anterior"
+              >
+                ←
+              </button>
+              <h2 className="min-w-[11rem] text-center font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--ink)]">
+                {monthLabel(year, month)}
+              </h2>
+              <button
+                type="button"
+                disabled={!canNext || isPending}
+                onClick={() => navigate(month + 1, platforms)}
+                className="hud-btn"
+                aria-label="Próximo mês"
+              >
+                →
+              </button>
+            </div>
           </div>
 
           <PlatformFilters
@@ -136,7 +160,11 @@ export function ReleaseCalendar({
               </p>
             </div>
           )}
-          <CalendarGrid cells={cells} platforms={platforms} />
+          <CalendarGrid
+            cells={cells}
+            year={year}
+            platforms={platforms}
+          />
           <p className="mt-4 text-center text-xs text-[var(--muted)]">
             {games.length} lançamento{games.length === 1 ? "" : "s"} · clique no
             dia para ver tudo

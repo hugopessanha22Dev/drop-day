@@ -1,7 +1,11 @@
 import { notFound } from "next/navigation";
 import { DayReleases } from "@/components/DayReleases";
 import { getMonthReleases } from "@/lib/releases";
-import { parseDayParam, parsePlatformsParam, platformsToParam } from "@/lib/params";
+import {
+  calendarHref,
+  parseDayParam,
+  parsePlatformsParam,
+} from "@/lib/params";
 import type { GameRelease } from "@/lib/types";
 
 type Params = Promise<{ date: string }>;
@@ -20,7 +24,7 @@ export default async function DayPage({
   if (!parsed) notFound();
 
   const platforms = parsePlatformsParam(query.platforms);
-  const backHref = `/?month=${parsed.month}&platforms=${encodeURIComponent(platformsToParam(platforms))}`;
+  const backHref = calendarHref(parsed.year, parsed.month, platforms);
 
   let games: GameRelease[] = [];
   let error: string | null = null;

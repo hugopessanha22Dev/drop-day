@@ -175,12 +175,12 @@
     "semantic_hash": ""
   },
   ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.ps1": {
-    "mtime": 1793480888.899721,
+    "mtime": 1793485469.4982665,
     "ast_hash": "9ecf230451dfd20ff4e0a2a01e80a4e6",
     "semantic_hash": ""
   },
   ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.sh": {
-    "mtime": 1793480888.9027216,
+    "mtime": 1793485469.4982665,
     "ast_hash": "e25ae501603ce6bf738198f5ce32ba83",
     "semantic_hash": ""
   },
@@ -315,8 +315,8 @@
     "semantic_hash": ""
   },
   "front-end/src/app/api/releases/route.ts": {
-    "mtime": 1785021033.1547418,
-    "ast_hash": "9100f20a855bfeee54e9618a503a122d",
+    "mtime": 1793486686.3020828,
+    "ast_hash": "1776cb10cd12f45d4e6a90062519bd95",
     "semantic_hash": ""
   },
   "front-end/src/app/conta/page.tsx": {
@@ -325,8 +325,8 @@
     "semantic_hash": ""
   },
   "front-end/src/app/dia/[date]/page.tsx": {
-    "mtime": 1785021033.1271951,
-    "ast_hash": "6395f3ad762f52dfcf6159483450b95f",
+    "mtime": 1793486686.3444617,
+    "ast_hash": "b5a180ed6186264c314c9745860dd01d",
     "semantic_hash": ""
   },
   "front-end/src/app/jogo/[id]/page.tsx": {
@@ -350,8 +350,8 @@
     "semantic_hash": ""
   },
   "front-end/src/app/page.tsx": {
-    "mtime": 1787418677.0517075,
-    "ast_hash": "1508515105200dae9b5b76bd47e1accd",
+    "mtime": 1793486686.3249185,
+    "ast_hash": "4d16f556d9ec1f89e6805e6edbab5f4a",
     "semantic_hash": ""
   },
   "front-end/src/auth.ts": {
@@ -365,8 +365,8 @@
     "semantic_hash": ""
   },
   "front-end/src/components/CalendarGrid.tsx": {
-    "mtime": 1787421638.6751688,
-    "ast_hash": "aad4b2a2af011ee514354be079ab073a",
+    "mtime": 1793486699.8115797,
+    "ast_hash": "6dcb5fab172ec013efa2676af60f7dbb",
     "semantic_hash": ""
   },
   "front-end/src/components/DayReleases.tsx": {
@@ -405,8 +405,8 @@
     "semantic_hash": ""
   },
   "front-end/src/components/ReleaseCalendar.tsx": {
-    "mtime": 1787420919.7703793,
-    "ast_hash": "0df3609b6fe9eb267e5c7217c84adaab",
+    "mtime": 1793486691.9315014,
+    "ast_hash": "be740120824cbb0b93188b166e508b4c",
     "semantic_hash": ""
   },
   "front-end/src/components/ReleaseStatusBadge.tsx": {
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "front-end/src/components/SiteHeader.tsx": {
-    "mtime": 1787421638.6751688,
-    "ast_hash": "10a116191d1a28a97b296d2c106f25bf",
+    "mtime": 1793485806.743978,
+    "ast_hash": "f6c0174559b471af49dde7a19d85a756",
     "semantic_hash": ""
   },
   "front-end/src/components/WishlistPanel.tsx": {
@@ -435,8 +435,8 @@
     "semantic_hash": ""
   },
   "front-end/src/jobs/refresh-releases.ts": {
-    "mtime": 1787420621.6986234,
-    "ast_hash": "43061fa4bd2b163a864f221b661fd793",
+    "mtime": 1793485707.9677577,
+    "ast_hash": "d0b49bedf793e168d5c659e54cbd0427",
     "semantic_hash": ""
   },
   "front-end/src/lib/affiliates.ts": {
@@ -470,8 +470,8 @@
     "semantic_hash": ""
   },
   "front-end/src/lib/params.ts": {
-    "mtime": 1785021033.130705,
-    "ast_hash": "a14515449083e477f1ec338220f5dc71",
+    "mtime": 1793486697.0943549,
+    "ast_hash": "89e4e0e659ecc1c39720db3988e29829",
     "semantic_hash": ""
   },
   "front-end/src/lib/platform-overrides.ts": {
@@ -490,13 +490,13 @@
     "semantic_hash": ""
   },
   "front-end/src/lib/releases-store.ts": {
-    "mtime": 1785021033.126691,
-    "ast_hash": "f8e28055cb9220ca436d5aa8b6e38be8",
+    "mtime": 1793485642.1203146,
+    "ast_hash": "fd8db23e04d35fb16404060e3e19837c",
     "semantic_hash": ""
   },
   "front-end/src/lib/releases.ts": {
-    "mtime": 1785021033.1402278,
-    "ast_hash": "42eaa7991609f383fa124be65b9440b2",
+    "mtime": 1793485642.1358342,
+    "ast_hash": "c9087c5151d9abbbb069e0907d7ec161",
     "semantic_hash": ""
   },
   "front-end/src/lib/stores.ts": {
@@ -510,8 +510,8 @@
     "semantic_hash": ""
   },
   "front-end/src/lib/types.ts": {
-    "mtime": 1785021033.130705,
-    "ast_hash": "d70fb97c0cb473310cb8cc6d07595153",
+    "mtime": 1793485601.810141,
+    "ast_hash": "0cbebe1d43e370749454051b56ca80e5",
     "semantic_hash": ""
   },
   "front-end/src/lib/user-actions.ts": {
@@ -612,6 +612,126 @@
   ".vscode/tasks.json": {
     "mtime": 1793480970.4408722,
     "ast_hash": "e243d27a5289cf09b3638ba349092509",
+    "semantic_hash": ""
+  },
+  "front-end/src/app/api/releases/route.test.ts": {
+    "mtime": 1793485762.7112038,
+    "ast_hash": "20fee6b124de0ea550036903a898f5cd",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/ReleaseCalendar.test.tsx": {
+    "mtime": 1793486726.8233237,
+    "ast_hash": "b683320c3c91cd232a5bf47094903da5",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/SiteHeaderYear.test.tsx": {
+    "mtime": 1793486726.8373733,
+    "ast_hash": "a504bfabbfea8bcbe30744d32ecefab3",
+    "semantic_hash": ""
+  },
+  "front-end/src/components/SiteHeaderYear.tsx": {
+    "mtime": 1793485806.7616456,
+    "ast_hash": "2ff70813e2f8d34cb8a6daf10f3b7d3b",
+    "semantic_hash": ""
+  },
+  "front-end/src/jobs/refresh-releases.test.ts": {
+    "mtime": 1793485717.5873332,
+    "ast_hash": "6c66aab4842f332a5937dbe569a31232",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/params.test.ts": {
+    "mtime": 1793486748.101243,
+    "ast_hash": "c17789b41e04fbc57296ec65b92146c7",
+    "semantic_hash": ""
+  },
+  "front-end/src/lib/releases-store.test.ts": {
+    "mtime": 1793485649.4987893,
+    "ast_hash": "98982f782fe76f5dc2e021c0f092789f",
+    "semantic_hash": ""
+  },
+  "front-end/vitest.config.ts": {
+    "mtime": 1793485731.08651,
+    "ast_hash": "0db0f3382005f86fc70ee47a78070501",
+    "semantic_hash": ""
+  },
+  ".github/prompts/opsx-apply.prompt.md": {
+    "mtime": 1793483445.7758672,
+    "ast_hash": "2ffe2525caec5a9e25190acda0ccb2b5",
+    "semantic_hash": ""
+  },
+  ".github/prompts/opsx-archive.prompt.md": {
+    "mtime": 1793483445.778868,
+    "ast_hash": "3b85a7716998c728310ac0d5793b562d",
+    "semantic_hash": ""
+  },
+  ".github/prompts/opsx-explore.prompt.md": {
+    "mtime": 1793483445.774869,
+    "ast_hash": "7cfaa8a097668cb08346fdba0d655ec6",
+    "semantic_hash": ""
+  },
+  ".github/prompts/opsx-propose.prompt.md": {
+    "mtime": 1793483445.7798684,
+    "ast_hash": "b70e5c6d3c8f2a18825806fd51ffc24e",
+    "semantic_hash": ""
+  },
+  ".github/prompts/opsx-sync.prompt.md": {
+    "mtime": 1793483445.7778685,
+    "ast_hash": "fdce239d21ee512a6bcbf69dee9a8f34",
+    "semantic_hash": ""
+  },
+  ".github/skills/openspec-apply-change/SKILL.md": {
+    "mtime": 1793483445.7698364,
+    "ast_hash": "dbf8facbc4b5d82d698d66193fc3c546",
+    "semantic_hash": ""
+  },
+  ".github/skills/openspec-archive-change/SKILL.md": {
+    "mtime": 1793483445.7723422,
+    "ast_hash": "e34e4809114bb9cb3783af84d4a561c9",
+    "semantic_hash": ""
+  },
+  ".github/skills/openspec-explore/SKILL.md": {
+    "mtime": 1793483445.768835,
+    "ast_hash": "6280f1f4ff630b762de47be23be96691",
+    "semantic_hash": ""
+  },
+  ".github/skills/openspec-propose/SKILL.md": {
+    "mtime": 1793483445.7738633,
+    "ast_hash": "28bbdbd03e71a897b0f66093e09c70c6",
+    "semantic_hash": ""
+  },
+  ".github/skills/openspec-sync-specs/SKILL.md": {
+    "mtime": 1793483445.7708373,
+    "ast_hash": "20adf6d280d89b1aeb6d73b6c4cc866a",
+    "semantic_hash": ""
+  },
+  "openspec/changes/add-2027-calendar-year-selector/.openspec.yaml": {
+    "mtime": 1793484720.5591753,
+    "ast_hash": "7a23656e3e8d207b4b0edbf7b2aa5849",
+    "semantic_hash": ""
+  },
+  "openspec/changes/add-2027-calendar-year-selector/design.md": {
+    "mtime": 1793484782.2206328,
+    "ast_hash": "47f304c051e1d1e8e6ef7b05b9ce984c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/add-2027-calendar-year-selector/proposal.md": {
+    "mtime": 1793484736.9777386,
+    "ast_hash": "6aaa6eb1cc3913c53409e31024f6451b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/add-2027-calendar-year-selector/specs/release-calendar-years/spec.md": {
+    "mtime": 1793484782.2190504,
+    "ast_hash": "f0f6f3843c898981c5668a36a2d19294",
+    "semantic_hash": ""
+  },
+  "openspec/changes/add-2027-calendar-year-selector/tasks.md": {
+    "mtime": 1793486761.1807327,
+    "ast_hash": "8df5d2dc9c0a23a27eb4d5cc39bb31f1",
+    "semantic_hash": ""
+  },
+  "openspec/config.yaml": {
+    "mtime": 1793483445.786388,
+    "ast_hash": "f0485a77ebdc65064eaaf407e2c9490f",
     "semantic_hash": ""
   }
 }

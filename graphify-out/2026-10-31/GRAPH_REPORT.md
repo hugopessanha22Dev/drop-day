@@ -1,11 +1,11 @@
-# Graph Report - game-release-calendar  (2026-08-22)
+# Graph Report - game-release-calendar  (2026-10-31)
 
 ## Corpus Check
-- 115 files · ~284,828 words
+- 116 files · ~284,898 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 650 nodes · 1014 edges · 58 communities (45 shown, 13 thin omitted)
+- 652 nodes · 1016 edges · 61 communities (48 shown, 13 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.76)
 - Token cost: 0 input · 0 output
 
@@ -66,8 +66,11 @@
 - [[_COMMUNITY_postcss.config.mjs|postcss.config.mjs]]
 - [[_COMMUNITY_recordToolUse.sh script|recordToolUse.sh script]]
 - [[_COMMUNITY_{ GET, POST }|{ GET, POST }]]
+- [[_COMMUNITY_user-actions.ts|user-actions.ts]]
 - [[_COMMUNITY_generate_tests|generate_tests.md]]
+- [[_COMMUNITY_backend-api.ts|backend-api.ts]]
 - [[_COMMUNITY_vercel.json|vercel.json]]
+- [[_COMMUNITY_affiliates.ts|affiliates.ts]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `PlatformKey` - 19 edges
@@ -88,31 +91,31 @@
   front-end/src/app/api/releases/route.ts → front-end/src/lib/types.ts
 - `DayPage()` --calls--> `getMonthReleases()`  [EXTRACTED]
   front-end/src/app/dia/[date]/page.tsx → front-end/src/lib/releases.ts
-- `toRelease()` --references--> `ALL_PLATFORMS`  [EXTRACTED]
-  front-end/src/app/jogo/[id]/page.tsx → front-end/src/lib/types.ts
-- `GamePage()` --calls--> `formatReleaseDate()`  [EXTRACTED]
-  front-end/src/app/jogo/[id]/page.tsx → front-end/src/lib/calendar.ts
+- `Home()` --calls--> `getGamesFromBackend()`  [EXTRACTED]
+  front-end/src/app/page.tsx → front-end/src/lib/backend-api.ts
+- `Home()` --calls--> `getMonthReleases()`  [EXTRACTED]
+  front-end/src/app/page.tsx → front-end/src/lib/releases.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (58 total, 13 thin omitted)
+## Communities (61 total, 13 thin omitted)
 
 ### Community 0 - "types.ts"
-Cohesion: 0.09
-Nodes (40): prisma, GamePage(), Params, toRelease(), BuyLinks(), Props, MetacriticBadge(), MetacriticScoreCard() (+32 more)
+Cohesion: 0.19
+Nodes (16): MetacriticBadge(), MetacriticScoreCard(), Props, toneBg(), criticLabel(), criticTone(), fetchHtml(), fetchMetacriticScores() (+8 more)
 
 ### Community 1 - "devDependencies"
-Cohesion: 0.06
-Nodes (58): DayPage(), Params, SearchParams, Home(), parseMonth(), SearchParams, CalendarGrid(), Props (+50 more)
+Cohesion: 0.07
+Nodes (56): DayPage(), Params, SearchParams, GamePage(), Params, toRelease(), Home(), parseMonth() (+48 more)
 
 ### Community 2 - "Game"
 Cohesion: 0.07
 Nodes (25): GameController, Page, Pageable, Game, GameResponse, GameRepository, Page, Pageable (+17 more)
 
 ### Community 3 - "refresh-releases.ts"
-Cohesion: 0.15
-Nodes (19): main(), once, main(), checkSecret(), GET(), POST(), unauthorized(), register() (+11 more)
+Cohesion: 0.14
+Nodes (19): prisma, main(), once, main(), checkSecret(), GET(), POST(), unauthorized() (+11 more)
 
 ### Community 4 - "README.md"
 Cohesion: 0.06
@@ -120,7 +123,7 @@ Nodes (30): Agente: affiliates, Checklist, Ler primeiro, Missão, Não fazer, St
 
 ### Community 5 - "page.tsx"
 Cohesion: 0.11
-Nodes (29): GET(), parsePlatforms(), PLATFORM_OVERRIDES, CHILD_ID_TO_KEY, CHILD_SLUG_TO_KEY, fetchAllMonthReleases(), fetchMonthReleases(), lastDayOfMonth() (+21 more)
+Nodes (28): GET(), parsePlatforms(), PLATFORM_OVERRIDES, CHILD_ID_TO_KEY, CHILD_SLUG_TO_KEY, fetchAllMonthReleases(), fetchMonthReleases(), lastDayOfMonth() (+20 more)
 
 ### Community 6 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -135,8 +138,8 @@ Cohesion: 0.08
 Nodes (25): dependencies, @auth/prisma-adapter, next, next-auth, @prisma/client, react, react-dom, name (+17 more)
 
 ### Community 9 - "stores.ts"
-Cohesion: 0.05
-Nodes (29): devDependencies, eslint, eslint-config-next, prisma, tailwindcss, @tailwindcss/postcss, tsx, @types/node (+21 more)
+Cohesion: 0.06
+Nodes (24): devDependencies, eslint, eslint-config-next, prisma, tailwindcss, @tailwindcss/postcss, tsx, @types/node (+16 more)
 
 ### Community 10 - "rawg.ts"
 Cohesion: 0.10
@@ -254,12 +257,24 @@ Nodes (4): Docker, DropDay API, Endpoints, Executar
 Cohesion: 0.50
 Nodes (3): Comandos na raiz, Fluxo de Desenvolvimento, Regras de mudanca
 
+### Community 56 - "user-actions.ts"
+Cohesion: 0.14
+Nodes (20): metadata, SearchParams, CommentView, GameDetail(), GamePageActions(), Props, Profile, ProfileForm() (+12 more)
+
 ### Community 57 - "generate_tests.md"
 Cohesion: 0.29
 Nodes (6): Final Summary, Plan for Test Generation, Post-Generation Test Summary, Pre-Generation Test Summary, Target Files for Test Generation, Work Progress
 
+### Community 58 - "backend-api.ts"
+Cohesion: 0.36
+Nodes (7): BackendGame, BackendPage, getGamesFromBackend(), monthDateRange(), supportedPlatforms, toGameRelease(), toPlatformKey()
+
+### Community 60 - "affiliates.ts"
+Cohesion: 0.62
+Nodes (6): affiliateEnv(), affiliatesConfigured(), amazonAffiliateLink(), getAffiliateBuyLinks(), searchQuery(), shopeeAffiliateLink()
+
 ## Knowledge Gaps
-- **302 isolated node(s):** `recordToolUse.sh script`, `recordToolUse.sh script`, `com.dropday:dropday-api`, `eslintConfig`, `nextConfig` (+297 more)
+- **303 isolated node(s):** `recordToolUse.sh script`, `recordToolUse.sh script`, `com.dropday:dropday-api`, `eslintConfig`, `nextConfig` (+298 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -269,14 +284,14 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `devDependencies` connect `stores.ts` to `compilerOptions`?**
   _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `recordToolUse.sh script`, `recordToolUse.sh script`, `com.dropday:dropday-api` to the rest of the system?**
-  _302 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `types.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.08941176470588236 - nodes in this community are weakly interconnected._
+  _303 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.06265822784810127 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06793206793206794 - nodes in this community are weakly interconnected._
 - **Should `Game` be split into smaller, more focused modules?**
   _Cohesion score 0.07467532467532467 - nodes in this community are weakly interconnected._
 - **Should `refresh-releases.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.1476923076923077 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13675213675213677 - nodes in this community are weakly interconnected._
 - **Should `README.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
+- **Should `page.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.10984848484848485 - nodes in this community are weakly interconnected._

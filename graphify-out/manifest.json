@@ -175,12 +175,12 @@
     "semantic_hash": ""
   },
   ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.ps1": {
-    "mtime": 1787418861.5239093,
+    "mtime": 1793480888.899721,
     "ast_hash": "9ecf230451dfd20ff4e0a2a01e80a4e6",
     "semantic_hash": ""
   },
   ".github/modernize/java-upgrade/hooks/scripts/recordToolUse.sh": {
-    "mtime": 1787418861.5239093,
+    "mtime": 1793480888.9027216,
     "ast_hash": "e25ae501603ce6bf738198f5ce32ba83",
     "semantic_hash": ""
   },
@@ -480,8 +480,8 @@
     "semantic_hash": ""
   },
   "front-end/src/lib/prisma.ts": {
-    "mtime": 1785021033.1337109,
-    "ast_hash": "7128e878cc94f9c4a31534dfbf0b2c79",
+    "mtime": 1793481519.8906467,
+    "ast_hash": "8212504429613b9c39973fe3e97c55cc",
     "semantic_hash": ""
   },
   "front-end/src/lib/rawg.ts": {
@@ -550,13 +550,13 @@
     "semantic_hash": ""
   },
   "back-end/README.md": {
-    "mtime": 1787418677.0507076,
-    "ast_hash": "b5ad3b88663f5931cb041ed73f49ab5e",
+    "mtime": 1787427639.764341,
+    "ast_hash": "51692450d852927163477081d57ef237",
     "semantic_hash": ""
   },
   "back-end/src/main/resources/application.yml": {
-    "mtime": 1787420263.68058,
-    "ast_hash": "911f475b083c471067d38c91ee8ecfbf",
+    "mtime": 1787427639.7663386,
+    "ast_hash": "656c0939b69fb2a234075640095b080c",
     "semantic_hash": ""
   },
   "docs/knowledge/development-workflow.md": {
@@ -607,6 +607,11 @@
   "front-end/vercel.json": {
     "mtime": 1787420621.6986234,
     "ast_hash": "5d6e2d06133033d231a85ddf339803a1",
+    "semantic_hash": ""
+  },
+  ".vscode/tasks.json": {
+    "mtime": 1793480970.4408722,
+    "ast_hash": "e243d27a5289cf09b3638ba349092509",
     "semantic_hash": ""
   }
 }

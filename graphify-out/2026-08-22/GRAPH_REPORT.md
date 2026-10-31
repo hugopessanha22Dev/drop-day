@@ -1,7 +1,7 @@
 # Graph Report - game-release-calendar  (2026-08-22)
 
 ## Corpus Check
-- 115 files · ~284,767 words
+- 115 files · ~284,798 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

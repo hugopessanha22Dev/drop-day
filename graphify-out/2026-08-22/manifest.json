@@ -365,8 +365,8 @@
     "semantic_hash": ""
   },
   "front-end/src/components/CalendarGrid.tsx": {
-    "mtime": 1787421081.1657972,
-    "ast_hash": "a448b38870b8a2832df4f83e179b0c31",
+    "mtime": 1787421638.6751688,
+    "ast_hash": "aad4b2a2af011ee514354be079ab073a",
     "semantic_hash": ""
   },
   "front-end/src/components/DayReleases.tsx": {
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "front-end/src/components/SiteHeader.tsx": {
-    "mtime": 1785021033.139228,
-    "ast_hash": "6a90714de9b5dde8d31a5118b665bd40",
+    "mtime": 1787421638.6751688,
+    "ast_hash": "10a116191d1a28a97b296d2c106f25bf",
     "semantic_hash": ""
   },
   "front-end/src/components/WishlistPanel.tsx": {
